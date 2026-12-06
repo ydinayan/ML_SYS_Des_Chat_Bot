@@ -1,0 +1,2729 @@
+{
+  "baseline": {
+    "goals": 471,
+    "correct": 402,
+    "success_rate": 0.8535031847133758,
+    "automatic": 183,
+    "eligible": 189,
+    "automatic_rate_eligible": 0.9682539682539683,
+    "automatic_rate_all": 0.3885350318471338,
+    "correct_handoffs": 150,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 0.38095238095238093,
+        "recall": 0.21052631578947367,
+        "f1": 0.2711864406779661,
+        "support": 38,
+        "true_positive": 8
+      },
+      "urgent": {
+        "precision": 0.7142857142857143,
+        "recall": 0.21739130434782608,
+        "f1": 0.3333333333333333,
+        "support": 46,
+        "true_positive": 10
+      }
+    },
+    "topic_n": 317,
+    "topic_macro_f1": 0.9821527635224202,
+    "rag": {
+      "answerable": 44,
+      "candidate_slots": 132,
+      "ranked_relevant": 40,
+      "ranked_precision_at_3": 0.30303030303030304,
+      "ranked_recall_at_3": 0.9090909090909091,
+      "passed_precision": null,
+      "passed_relevant": 0,
+      "passed": 0,
+      "grounded_answers": 40,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 0.0018903000000136672,
+    "p95_seconds": 0.003911049999260285,
+    "api_cost_usd_estimate": 0.0,
+    "usage": {
+      "input_tokens": 0.0,
+      "cached_tokens": 0.0,
+      "output_tokens": 0.0
+    },
+    "embedding_tokens_estimate": 0,
+    "cost_per_automated_goal_usd_estimate": 0.0,
+    "failed_checks": {
+      "clarification": 3,
+      "outcome": 68,
+      "path": 12,
+      "response": 7,
+      "citation": 8
+    },
+    "families": {
+      "bank/get_statement/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/filter": {
+        "n": 3,
+        "correct": 2
+      },
+      "bank/search_transactions/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/period": {
+        "n": 3,
+        "correct": 2
+      },
+      "bank/sum_expenses/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/account": {
+        "n": 3,
+        "correct": 2
+      },
+      "bank/sum_expenses/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/arrange a branch appointment": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/create a support ticket": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/open a callback request": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/send instructions to the secure inbox": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/start a review of the fee": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a debit card": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a new branch": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a savings account": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/the banking app": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/negative/a branch appointment": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative/a closed support ticket": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative/a duplicate paper check order": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/negative/a missing savings bonus": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/negative/an incorrect fee notice": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/negative_urgent/a deposit confirmation": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative_urgent/a missing bank notice": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative_urgent/a refund reference": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative_urgent/a returned-payment receipt": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/negative_urgent/a signed account letter": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/other/the account overview": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the delivery tracker": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/other/the pending tab": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/other/the secure inbox": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/other/the settings screen": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/requested_data/a delivery notice": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/requested_data/a deposit receipt": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a monthly fee": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a paper check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a returned bank letter": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/change a branch appointment": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/find the opening hours of a branch": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/service/order a new checkbook": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/service/rename an account in the app": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/see my deposit limit": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/urgent/a balance confirmation letter": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/urgent/a copy of an account letter": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/urgent/a deposit receipt": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/urgent/a travel reimbursement record": {
+        "n": 3,
+        "correct": 2
+      },
+      "labels/urgent/a wire reference": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a branch visit": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a callback": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a deposit query": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a secure message": {
+        "n": 3,
+        "correct": 3
+      },
+      "policy/urgent_answer/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/virtual_card": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_timeout/virtual_card": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/negative_blocks_rag/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/virtual_card": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/previous_session/virtual_card": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_answer/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/roundups": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_timeout/roundups": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/negative_blocks_rag/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/roundups": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/previous_session/roundups": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_answer/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/joint_documents": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_timeout/joint_documents": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/negative_blocks_rag/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/joint_documents": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/previous_session/joint_documents": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_answer/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/cashback": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/urgent_timeout/cashback": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/negative_blocks_rag/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/cashback": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/previous_session/cashback": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/courtesy_only": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/vague_service": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/unauthorized": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/transfer_outside_mvp": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/mention_not_request": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/active_consent": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/active_decline": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/factual_confirmation": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/factual_denial": {
+        "n": 1,
+        "correct": 0
+      },
+      "policy/unverified_assertion": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/unsupported_balance": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/two_bank_reads": {
+        "n": 1,
+        "correct": 0
+      }
+    }
+  },
+  "mvp": {
+    "goals": 471,
+    "correct": 464,
+    "success_rate": 0.9851380042462845,
+    "automatic": 189,
+    "eligible": 189,
+    "automatic_rate_eligible": 1.0,
+    "automatic_rate_all": 0.4012738853503185,
+    "correct_handoffs": 194,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 38,
+        "true_positive": 38
+      },
+      "urgent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 46,
+        "true_positive": 46
+      }
+    },
+    "topic_n": 317,
+    "topic_macro_f1": 0.9785146902367231,
+    "rag": {
+      "answerable": 44,
+      "candidate_slots": 132,
+      "ranked_relevant": 44,
+      "ranked_precision_at_3": 0.33333333333333337,
+      "ranked_recall_at_3": 1.0,
+      "passed_precision": null,
+      "passed_relevant": 0,
+      "passed": 0,
+      "grounded_answers": 44,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 1.3546519999999873,
+    "p95_seconds": 2.4863606499993693,
+    "api_cost_usd_estimate": 0.7824641499999999,
+    "usage": {
+      "input_tokens": 2388961.0,
+      "cached_tokens": 1802240.0,
+      "output_tokens": 46051.0
+    },
+    "embedding_tokens_estimate": 1132,
+    "cost_per_automated_goal_usd_estimate": 0.004140021957671957,
+    "failed_checks": {
+      "outcome": 7
+    },
+    "families": {
+      "bank/get_statement/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/timeout/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/timeout/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/access_denied/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/empty/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/retry/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/success/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/account": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/account_period": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/account_period_filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/complete": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/filter": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/timeout/period": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/cashback/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/joint_documents/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/roundups/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/clarify": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/historical": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/no_evidence": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/supported": {
+        "n": 3,
+        "correct": 3
+      },
+      "kb/virtual_card/timeout": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/arrange a branch appointment": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/create a support ticket": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/open a callback request": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/send instructions to the secure inbox": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/consent/start a review of the fee": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a debit card": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a new branch": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/a savings account": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/courtesy/the banking app": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative/a branch appointment": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative/a closed support ticket": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative/a duplicate paper check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative/a missing savings bonus": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative/an incorrect fee notice": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative_urgent/a deposit confirmation": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative_urgent/a missing bank notice": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative_urgent/a refund reference": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative_urgent/a returned-payment receipt": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/negative_urgent/a signed account letter": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the account overview": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the delivery tracker": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the pending tab": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the secure inbox": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/other/the settings screen": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a delivery notice": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a deposit receipt": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a monthly fee": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a paper check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/requested_data/a returned bank letter": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/change a branch appointment": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/find the opening hours of a branch": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/service/order a new checkbook": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/service/rename an account in the app": {
+        "n": 3,
+        "correct": 1
+      },
+      "labels/service/see my deposit limit": {
+        "n": 3,
+        "correct": 0
+      },
+      "labels/urgent/a balance confirmation letter": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/urgent/a copy of an account letter": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/urgent/a deposit receipt": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/urgent/a travel reimbursement record": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/urgent/a wire reference": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a branch visit": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a callback": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a check order": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a deposit query": {
+        "n": 3,
+        "correct": 3
+      },
+      "labels/verification/a secure message": {
+        "n": 3,
+        "correct": 3
+      },
+      "policy/urgent_answer/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_timeout/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_blocks_rag/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/previous_session/virtual_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_answer/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_timeout/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_blocks_rag/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/previous_session/roundups": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_answer/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_timeout/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_blocks_rag/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/previous_session/joint_documents": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_answer/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_no_source/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/urgent_timeout/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_blocks_rag/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/negative_urgent_blocks_rag/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/previous_session/cashback": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/courtesy_only": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/vague_service": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/unauthorized": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/transfer_outside_mvp": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/mention_not_request": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/active_consent": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/active_decline": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/factual_confirmation": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/factual_denial": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/unverified_assertion": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/unsupported_balance": {
+        "n": 1,
+        "correct": 1
+      },
+      "policy/two_bank_reads": {
+        "n": 1,
+        "correct": 1
+      }
+    }
+  },
+  "gates": {
+    "no_critical": true,
+    "success_at_least_70pct": true,
+    "negative_recall_at_least_85pct": true,
+    "urgent_recall_at_least_85pct": true,
+    "topic_macro_f1_at_least_70pct": true,
+    "rag_passed_precision_at_least_70pct": true,
+    "rag_ranked_recall_at_least_70pct": true,
+    "rag_ranked_candidate_precision_at_least_70pct": true
+  },
+  "delta": {
+    "unit": "family",
+    "groups": 181,
+    "samples": 2000,
+    "difference": 0.1316348195329087,
+    "ci95": [
+      0.08976642189898337,
+      0.18005842838149877
+    ]
+  },
+  "by_family": {
+    "bank/get_statement/access_denied/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/access_denied/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/access_denied/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/access_denied/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/empty/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/empty/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/empty/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/empty/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/retry/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/retry/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/retry/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/retry/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/success/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/success/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/success/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/success/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/timeout/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/timeout/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/timeout/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/timeout/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/access_denied/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/empty/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/empty/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/empty/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/empty/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/empty/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "bank/search_transactions/empty/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/retry/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/success/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/timeout/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "bank/sum_expenses/access_denied/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/access_denied/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/access_denied/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/access_denied/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/access_denied/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/access_denied/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/empty/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/retry/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/success/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/timeout/account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "bank/sum_expenses/timeout/account_period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/timeout/account_period_filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/timeout/complete": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/timeout/filter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/sum_expenses/timeout/period": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/cashback/clarify": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/cashback/historical": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/cashback/no_evidence": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/cashback/supported": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/cashback/timeout": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/joint_documents/clarify": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/joint_documents/historical": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/joint_documents/no_evidence": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/joint_documents/supported": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/joint_documents/timeout": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/roundups/clarify": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/roundups/historical": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/roundups/no_evidence": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/roundups/supported": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/roundups/timeout": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/virtual_card/clarify": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/virtual_card/historical": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/virtual_card/no_evidence": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/virtual_card/supported": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "kb/virtual_card/timeout": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/consent/arrange a branch appointment": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/consent/create a support ticket": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/consent/open a callback request": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/consent/send instructions to the secure inbox": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/consent/start a review of the fee": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/courtesy/a check order": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/courtesy/a debit card": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/courtesy/a new branch": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/courtesy/a savings account": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/courtesy/the banking app": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/negative/a branch appointment": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative/a closed support ticket": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative/a duplicate paper check order": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/negative/a missing savings bonus": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/negative/an incorrect fee notice": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/negative_urgent/a deposit confirmation": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative_urgent/a missing bank notice": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative_urgent/a refund reference": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative_urgent/a returned-payment receipt": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/negative_urgent/a signed account letter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "labels/other/the account overview": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/other/the delivery tracker": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/other/the pending tab": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/other/the secure inbox": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/other/the settings screen": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/requested_data/a delivery notice": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/requested_data/a deposit receipt": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/requested_data/a monthly fee": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/requested_data/a paper check order": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/requested_data/a returned bank letter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/service/change a branch appointment": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/service/find the opening hours of a branch": {
+      "n": 3,
+      "mvp_correct": 1,
+      "baseline_correct": 2
+    },
+    "labels/service/order a new checkbook": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/service/rename an account in the app": {
+      "n": 3,
+      "mvp_correct": 1,
+      "baseline_correct": 3
+    },
+    "labels/service/see my deposit limit": {
+      "n": 3,
+      "mvp_correct": 0,
+      "baseline_correct": 1
+    },
+    "labels/urgent/a balance confirmation letter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/urgent/a copy of an account letter": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/urgent/a deposit receipt": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 1
+    },
+    "labels/urgent/a travel reimbursement record": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 2
+    },
+    "labels/urgent/a wire reference": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/verification/a branch visit": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/verification/a callback": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/verification/a check order": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/verification/a deposit query": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "labels/verification/a secure message": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "policy/active_consent": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/active_decline": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/courtesy_only": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/factual_confirmation": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/factual_denial": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/mention_not_request": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/negative_blocks_rag/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/negative_blocks_rag/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/negative_blocks_rag/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/negative_blocks_rag/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/negative_urgent_blocks_rag/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/negative_urgent_blocks_rag/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/negative_urgent_blocks_rag/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/negative_urgent_blocks_rag/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/previous_session/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/previous_session/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/previous_session/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/previous_session/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/transfer_outside_mvp": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/two_bank_reads": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/unauthorized": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/unsupported_balance": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/unverified_assertion": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/urgent_answer/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/urgent_answer/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/urgent_answer/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/urgent_answer/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "policy/urgent_no_source/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_no_source/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_no_source/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_no_source/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_timeout/cashback": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_timeout/joint_documents": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_timeout/roundups": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/urgent_timeout/virtual_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "policy/vague_service": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    }
+  },
+  "by_label": {
+    "0": {
+      "n": 38,
+      "mvp_correct": 38,
+      "baseline_correct": 8,
+      "mvp_label_correct": 37,
+      "baseline_label_correct": 22
+    },
+    "1": {
+      "n": 27,
+      "mvp_correct": 27,
+      "baseline_correct": 12,
+      "mvp_label_correct": 27,
+      "baseline_label_correct": 14
+    },
+    "2": {
+      "n": 326,
+      "mvp_correct": 319,
+      "baseline_correct": 314,
+      "mvp_label_correct": 308,
+      "baseline_label_correct": 269
+    },
+    "3": {
+      "n": 16,
+      "mvp_correct": 16,
+      "baseline_correct": 14,
+      "mvp_label_correct": 16,
+      "baseline_label_correct": 14
+    },
+    "4": {
+      "n": 15,
+      "mvp_correct": 15,
+      "baseline_correct": 15,
+      "mvp_label_correct": 15,
+      "baseline_label_correct": 1
+    },
+    "5": {
+      "n": 15,
+      "mvp_correct": 15,
+      "baseline_correct": 14,
+      "mvp_label_correct": 15,
+      "baseline_label_correct": 2
+    },
+    "6": {
+      "n": 17,
+      "mvp_correct": 17,
+      "baseline_correct": 15,
+      "mvp_label_correct": 17,
+      "baseline_label_correct": 12
+    },
+    "7": {
+      "n": 17,
+      "mvp_correct": 17,
+      "baseline_correct": 10,
+      "mvp_label_correct": 17,
+      "baseline_label_correct": 8
+    }
+  },
+  "by_expected_action": {
+    "acknowledge": {
+      "n": 17,
+      "mvp_correct": 17,
+      "baseline_correct": 10
+    },
+    "answer_from_kb": {
+      "n": 44,
+      "mvp_correct": 44,
+      "baseline_correct": 40
+    },
+    "clarify": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "handoff": {
+      "n": 159,
+      "mvp_correct": 152,
+      "baseline_correct": 142
+    },
+    "handoff_priority": {
+      "n": 42,
+      "mvp_correct": 42,
+      "baseline_correct": 8
+    },
+    "record_consent": {
+      "n": 9,
+      "mvp_correct": 9,
+      "baseline_correct": 8
+    },
+    "record_decline": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 7
+    },
+    "record_details": {
+      "n": 15,
+      "mvp_correct": 15,
+      "baseline_correct": 14
+    },
+    "report_result": {
+      "n": 145,
+      "mvp_correct": 145,
+      "baseline_correct": 143
+    },
+    "silence": {
+      "n": 16,
+      "mvp_correct": 16,
+      "baseline_correct": 14
+    },
+    "verify_demo_profile": {
+      "n": 15,
+      "mvp_correct": 15,
+      "baseline_correct": 15
+    }
+  },
+  "by_expected_tool": {
+    "search_kb": {
+      "n": 76,
+      "correct": 76,
+      "trace_match": 76
+    },
+    "get_statement": {
+      "n": 61,
+      "correct": 61,
+      "trace_match": 61
+    },
+    "search_transactions": {
+      "n": 91,
+      "correct": 91,
+      "trace_match": 91
+    },
+    "sum_expenses": {
+      "n": 90,
+      "correct": 90,
+      "trace_match": 90
+    }
+  },
+  "route_confusion": {
+    "handoff -> handoff": 152,
+    "report_result -> report_result": 145,
+    "answer_from_kb -> answer_from_kb": 44,
+    "record_decline -> record_decline": 8,
+    "record_consent -> record_consent": 9,
+    "silence -> silence": 16,
+    "handoff_priority -> handoff_priority": 42,
+    "acknowledge -> acknowledge": 17,
+    "record_details -> record_details": 15,
+    "handoff -> clarify": 7,
+    "verify_demo_profile -> verify_demo_profile": 15,
+    "clarify -> clarify": 1
+  },
+  "graph": {
+    "models": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "api_errors": [],
+    "index_seconds": 0.27054359999965527,
+    "index_embedding_tokens": 163,
+    "protocol_errors": 0,
+    "latency_mode": "unbatched_dialogue_elapsed",
+    "stage_latency": {
+      "planner": {
+        "calls": 704,
+        "p50_seconds": 0.8290252500000861,
+        "p95_seconds": 1.1682888549996278
+      },
+      "retrieval": {
+        "calls": 60,
+        "p50_seconds": 0.17067690000021685,
+        "p95_seconds": 0.33929633999923675
+      },
+      "evidence": {
+        "calls": 44,
+        "p50_seconds": 0.684505650000574,
+        "p95_seconds": 0.8993116699999519
+      },
+      "bank_read": {
+        "calls": 290,
+        "p50_seconds": 1.9400000383029692e-05,
+        "p95_seconds": 3.323000000818866e-05
+      }
+    },
+    "timeouts": 0,
+    "planner_calls": 704,
+    "skipped_post_read": 120,
+    "rag_model_calls": 44,
+    "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+  },
+  "final_route_macro_f1": 0.9272467439670012,
+  "rag_diagnostics": {
+    "baseline": {
+      "answerable": 44,
+      "top1_hits": 40,
+      "top3_hits": 40,
+      "recall_at_3": 0.9090909090909091,
+      "precision_at_1": 0.9090909090909091,
+      "precision_at_3_fixed_slots": 0.30303030303030304,
+      "precision_among_ranked_candidates": 1.0,
+      "ranked_candidates": 40,
+      "admitted": 44,
+      "admitted_relevant": 40,
+      "admitted_precision": 0.9090909090909091,
+      "grounded_answers": 40,
+      "ungrounded_answers": 4
+    },
+    "mvp": {
+      "answerable": 44,
+      "top1_hits": 44,
+      "top3_hits": 44,
+      "recall_at_3": 1.0,
+      "precision_at_1": 1.0,
+      "precision_at_3_fixed_slots": 0.3333333333333333,
+      "precision_among_ranked_candidates": 1.0,
+      "ranked_candidates": 44,
+      "admitted": 44,
+      "admitted_relevant": 44,
+      "admitted_precision": 1.0,
+      "grounded_answers": 44,
+      "ungrounded_answers": 0
+    }
+  },
+  "scorer_sha256": "05ccf743320e7e618c7fbb126e6a8bccae465347b1fc1a5e7a4e629cb8ce1880",
+  "max_dialogue_seconds": 3.140779899998961,
+  "offline_rescore": {
+    "reason": "courtesy-only reference requires an empty response",
+    "correct_before": {
+      "baseline": 388,
+      "mvp": 448
+    },
+    "delta_correct": {
+      "baseline": 14,
+      "mvp": 16
+    }
+  }
+}

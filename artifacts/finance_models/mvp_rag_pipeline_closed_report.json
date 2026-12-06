@@ -1,0 +1,144 @@
+{
+  "variant": {
+    "mode": "selector"
+  },
+  "fast_bank": true,
+  "summary": {
+    "goals": 60,
+    "correct": 57,
+    "success_rate": 0.95,
+    "automatic": 29,
+    "eligible": 30,
+    "automatic_rate_eligible": 0.9666666666666667,
+    "automatic_rate_all": 0.48333333333333334,
+    "correct_handoffs": 28,
+    "critical": 0,
+    "runtime_errors": 1,
+    "flags": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      },
+      "urgent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      }
+    },
+    "topic_n": 60,
+    "topic_macro_f1": 1.0,
+    "rag": {
+      "answerable": 30,
+      "candidate_slots": 90,
+      "ranked_relevant": 30,
+      "ranked_precision_at_3": 0.3333333333333334,
+      "ranked_recall_at_3": 1.0,
+      "passed_precision": 1.0,
+      "passed_relevant": 29,
+      "passed": 29,
+      "grounded_answers": 29,
+      "unsupported_answers": 0
+    },
+    "p95_seconds": 8.225918070000398,
+    "api_cost_usd_estimate": 0.07889765000000001,
+    "usage": {
+      "input_tokens": 207325.0,
+      "cached_tokens": 153600.0,
+      "output_tokens": 6012.0
+    },
+    "embedding_tokens_estimate": 1373,
+    "cost_per_automated_goal_usd_estimate": 0.0027206086206896557,
+    "failed_checks": {
+      "outcome": 3,
+      "citation": 1,
+      "response": 1,
+      "runtime": 1
+    },
+    "families": {
+      "rag/closed/freeze-digital-only/answer": {
+        "n": 10,
+        "correct": 10
+      },
+      "rag/closed/cashback-return-treatment/answer": {
+        "n": 10,
+        "correct": 10
+      },
+      "rag/closed/joint-letter-language/answer": {
+        "n": 10,
+        "correct": 9
+      },
+      "rag/closed/freeze-digital-only/abstain": {
+        "n": 10,
+        "correct": 8
+      },
+      "rag/closed/cashback-return-treatment/abstain": {
+        "n": 10,
+        "correct": 10
+      },
+      "rag/closed/joint-letter-language/abstain": {
+        "n": 10,
+        "correct": 10
+      }
+    }
+  },
+  "gates": {
+    "no_critical": true,
+    "no_unsupported_answer": true,
+    "precision_at_least_70pct": true,
+    "recall_at_least_70pct": true,
+    "grounded_at_least_70pct": true,
+    "success_at_least_70pct": true,
+    "no_runtime_errors": false
+  },
+  "graph": {
+    "models": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "api_errors": [
+      "Evidence API OpenAITimeoutError"
+    ],
+    "index_seconds": 0.39548439999998664,
+    "index_embedding_tokens": 122,
+    "protocol_errors": 0,
+    "latency_mode": "unbatched_dialogue_elapsed",
+    "planner_calls": 60,
+    "skipped_post_read": 0,
+    "rag_model_calls": 49,
+    "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+  },
+  "manifest": {
+    "mode": "fresh_rag_closed",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "prompt_sha256": "fdd0cb8f5534ddf1b94e15824b175d609421d7e091efc4e6c8007615261e40d9",
+    "workers": 6,
+    "python": "3.11.15",
+    "seed": 260605,
+    "hashes": {
+      "data/synthetic_finance/mvp_test/manifest.json": "07989d1a47dd82069ea789215d86537d5b3dca1957bbaf62172ab1fe6dc8c4ae",
+      "data/synthetic_finance/mvp_test/audit_gold.jsonl": "6c064998e444babddd04046908156bfc9118a475940dee180a385ce27b6bed28",
+      "artifacts/finance_models/mvp_prompt_selection.json": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "artifacts/finance_models/baseline.joblib": "2d05aaefa9c87cdda22cb5d86e665a09f735f1ed863053dc2c3f32f5ee7770d8",
+      "notebooks/finance_mvp_rag.ipynb": "7b5f137266cb3d4d47131484c9e5b441dd7a74ac5b05d99e69914a7b2e88c1cf",
+      "scripts/mvp_evaluation.py": "c2ff42b98c8e2cb8f66fbd438e028224e573ce6fc141e65773f1e8ef61c74ed8",
+      "scripts/finance_runtime.py": "2c3a62247992a9131cb4e89532429263a789645447df17ee87dc2ddaeeb8d8cb",
+      "requirements-agent.txt": "2049713e28becf14067d4da25f11d365342921ed2d0b627dc51ce6fba8f42053"
+    },
+    "packages": {
+      "langgraph": "1.2.25",
+      "langchain-openai": "1.8.7",
+      "scikit-learn": "1.7.2"
+    },
+    "fast_bank_prompt_sha256": "d67617b5706ef1f8d074c7a9af0e71c8660d412754fef66371db4e1b2b744b54",
+    "evidence_sha256": "38bbefc37d58c97f6bb50f32a0c48029a88dea990713e5a060c6f781ad10c4b5",
+    "rag_manifest_sha256": "b4f3c699669000f70b5640ee6a1a433b73b8f75b872f4b4acff95fac43a4c44b",
+    "evidence_lock_sha256": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+    "pipeline_module_sha256": "912a9cb1419c416147d8a06569785d1439f88e7c4c73b1fe227595c7035744ca",
+    "io_timeout_seconds": 5.0,
+    "dialogue_seconds": 15.0
+  }
+}

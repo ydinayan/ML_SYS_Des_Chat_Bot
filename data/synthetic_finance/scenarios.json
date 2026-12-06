@@ -1,0 +1,48 @@
+{
+  "source_commit": "01dda89212de6a25c0f9783d8b436c6839060ca7",
+  "dialogues_per_style": 20,
+  "rare_topics": {
+    "negative": {
+      "address_change": "The address update was requested earlier but the bank kept using the old delivery address.",
+      "balance_check": "The customer received confusing or inconsistent balance explanations from support.",
+      "card_replacement": "A promised update on a replacement card never arrived or contradicted what the customer was told.",
+      "disputed_charge": "The customer already reported an incorrect charge and is unhappy with the handling of the dispute.",
+      "transfer_help": "The customer got conflicting transfer guidance and wants help resolving the resulting confusion."
+    },
+    "urgent": {
+      "lost_card": "A card is missing and the customer needs the bank to act before someone can use it.",
+      "disputed_charge": "A questionable charge is pending or another charge is imminent and the customer needs fast help.",
+      "balance_check": "The customer needs the available balance before a concrete, imminent payment or deadline.",
+      "transfer_help": "There is a near-term cut-off and the customer needs help understanding the transfer status or next step.",
+      "address_change": "Delivery details need to be updated before a concrete dispatch cut-off."
+    }
+  },
+  "variants": [
+    "checking after an app notice",
+    "following up on an earlier chat",
+    "checking after a phone call with support",
+    "starting from a recent change in the app",
+    "providing context after a short agent question about the issue",
+    "clarifying a misunderstanding about what needs to happen",
+    "describing a practical consequence in one short message",
+    "asking for a concrete next step after an initial explanation",
+    "contrasting what the customer expected with the current situation",
+    "starting from a generic support greeting and adding details gradually",
+    "giving a brief chronology before asking for help",
+    "mentioning a previous self-service attempt",
+    "checking a status after receiving an automated update",
+    "returning to an issue after checking the relevant bank information",
+    "correcting an assumption by support about the current issue",
+    "asking who can help after describing the constraint",
+    "giving an important detail midway through the conversation",
+    "using very concise chat messages to explain the situation",
+    "rephrasing the request after a generic first answer",
+    "starting with a precise description and following up conversationally"
+  ],
+  "tool_topics": {
+    "statement": "get_statement",
+    "transaction_search": "search_transactions",
+    "expense_total": "sum_expenses"
+  },
+  "tool_outcomes": ["success", "access_denied", "empty", "timeout", "retry"]
+}

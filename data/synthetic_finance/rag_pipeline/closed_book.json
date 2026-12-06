@@ -1,0 +1,62 @@
+[
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-freeze-digital-only",
+    "question": "checking whether a virtual card freeze affects plastic",
+    "answer": "Freezing the virtual card leaves the physical card available."
+  },
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-freeze-digital-only-related",
+    "question": "checking whether a physical card freeze affects plastic",
+    "answer": "Freezing the physical card blocks card-present purchases."
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-cashback-return-treatment",
+    "question": "cashback treatment of a refunded purchase",
+    "answer": "Cashback on a refunded purchase is deducted from the next cashback balance."
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-cashback-return-treatment-related",
+    "question": "cashback treatment of an eligible purchase",
+    "answer": "Eligible purchases appear in pending cashback after settlement."
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-joint-letter-language",
+    "question": "languages available for a joint account confirmation letter",
+    "answer": "The joint account confirmation letter is available in English and Spanish."
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "version": "trial",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "chunk_id": "closed-joint-letter-language-related",
+    "question": "currency shown on a joint account confirmation letter",
+    "answer": "The confirmation letter shows the account's original currency."
+  }
+]
