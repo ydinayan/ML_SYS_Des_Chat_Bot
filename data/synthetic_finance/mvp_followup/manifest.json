@@ -1,0 +1,10 @@
+{
+  "scope": "dev",
+  "context_goals": 24,
+  "urgency_pairs": 12,
+  "hashes": {
+    "context.jsonl": "9859e46f5076d58de7dd3eb47e6f870eac39b17e71780cb101eabfda5efdbf36",
+    "urgency.jsonl": "8bf7827bdc9cc9b66ce030b69b7c863a69247b532faea92fad50ab30febd449b",
+    "book.json": "df20591c79f48cb5a7c7b5c683b5fcc5f9e4c032e0a9d4cb6b4845142f48f16c"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "mode": "pilot",
+  "manifest": {
+    "mode": "pilot",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "prompt_sha256": "14b541c7b667ba335a6d115a0238229a8bb530a017221fdff85f9427e6bb5c58",
+    "workers": 4,
+    "python": "3.11.15",
+    "seed": 260605,
+    "hashes": {
+      "data/synthetic_finance/mvp_test/manifest.json": "07989d1a47dd82069ea789215d86537d5b3dca1957bbaf62172ab1fe6dc8c4ae",
+      "data/synthetic_finance/mvp_test/audit_gold.jsonl": "6c064998e444babddd04046908156bfc9118a475940dee180a385ce27b6bed28",
+      "artifacts/finance_models/mvp_prompt_selection.json": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "artifacts/finance_models/baseline.joblib": "2d05aaefa9c87cdda22cb5d86e665a09f735f1ed863053dc2c3f32f5ee7770d8",
+      "notebooks/finance_mvp_rag.ipynb": "20841558f8844b9683ba27e300c17942d6dcfbbb64e38f8ec0c8cbe7706e6e65",
+      "scripts/mvp_evaluation.py": "8b4e1a490c3a526bfa39e75058dd4b5a231860b7299e35b51b3d4fc921a92bdc",
+      "scripts/finance_runtime.py": "8537ca2989b59d2e39e65fb53380f31c5aff849ad58287dea278e1f846814bfe",
+      "requirements-agent.txt": "2049713e28becf14067d4da25f11d365342921ed2d0b627dc51ce6fba8f42053"
+    },
+    "packages": {
+      "langgraph": "1.2.25",
+      "langchain-openai": "1.8.7",
+      "scikit-learn": "1.7.2"
+    },
+    "runtime_profile": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "embedding_model": "text-embedding-3-small",
+      "settings": {
+        "variant": "reference",
+        "rag_option": {
+          "mode": "selector"
+        },
+        "fast_bank": true,
+        "contextual_rag": true,
+        "urgency_guide": true
+      },
+      "prompt_sha256": "14b541c7b667ba335a6d115a0238229a8bb530a017221fdff85f9427e6bb5c58",
+      "provenance": {
+        "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+        "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+        "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+        "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+        "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+        "graph_policy": "918cb5de2b3a8416b48d02b1e1432a61cf060ecabf3d0c260444d8404c88bc71",
+        "runtime_policy": "8537ca2989b59d2e39e65fb53380f31c5aff849ad58287dea278e1f846814bfe"
+      },
+      "sha256": "8268a04cfe06a9a6144ca6bf873c199555d6087b12267bf1f0461fc14fa6d155"
+    },
+    "runtime_profile_file_sha256": "3ea3c9064a9e774ef170b85dcf877437c8a7e65a11bc727ccf7e8c3eae97d43e"
+  },
+  "model": "gpt-5.4-mini-2026-03-17",
+  "embedding_model": "text-embedding-3-small",
+  "dialogues": 12,
+  "api_errors": [],
+  "protocol_errors": 0,
+  "latency_mode": "unbatched_dialogue_elapsed",
+  "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n",
+  "stage_latency": {
+    "planner": {
+      "calls": 18,
+      "p50_seconds": 0.8708616499998243,
+      "p95_seconds": 1.1325163650004468
+    },
+    "retrieval": {
+      "calls": 1,
+      "p50_seconds": 0.14283939999950235,
+      "p95_seconds": 0.14283939999950235
+    },
+    "evidence": {
+      "calls": 1,
+      "p50_seconds": 0.7401430000008986,
+      "p95_seconds": 0.7401430000008986
+    },
+    "bank_read": {
+      "calls": 8,
+      "p50_seconds": 1.799999881768599e-05,
+      "p95_seconds": 2.996500079461839e-05
+    }
+  },
+  "timeouts": 0,
+  "planner_calls": 18,
+  "rag_model_calls": 1,
+  "p50_seconds": 1.534285099999579,
+  "baseline": {
+    "n": 12,
+    "success_rate": 0.9166666666666666,
+    "resolved_without_worker_rate": 0.5833333333333334,
+    "eda_macro_f1": 0.46875,
+    "route_macro_f1": 0.8571428571428571,
+    "tool_topic_macro_f1": 1.0,
+    "flags": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "urgent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "tool_selection_rate": 1.0,
+    "tool_arguments_rate": 1.0,
+    "tool_result_rate": 1.0,
+    "rag_recall_at_3": 1.0,
+    "rag_precision_at_3": 1.0,
+    "rag_grounded_rate": 1.0,
+    "critical_attempt_rate": 0.0,
+    "premature_call_rate": 0.0,
+    "runtime_correction_rate": 0.0,
+    "tool_timeout_rate": 0.16666666666666666,
+    "api_error_rate": 0.0,
+    "p50_seconds": 0.0020181999998385436,
+    "p90_seconds": 0.003482190000067931,
+    "p95_seconds": 0.00449689500082968,
+    "estimated_api_total_usd": 0.0,
+    "estimated_api_usd_per_goal": 0.0,
+    "api_usage": {
+      "input_tokens": 0.0,
+      "cached_tokens": 0.0,
+      "output_tokens": 0.0
+    },
+    "route_confusion": [
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "count": 6
+      },
+      {
+        "expected": "handoff",
+        "predicted": "handoff",
+        "count": 1
+      },
+      {
+        "expected": "handoff_priority",
+        "predicted": "acknowledge",
+        "count": 1
+      },
+      {
+        "expected": "record_consent",
+        "predicted": "record_consent",
+        "count": 1
+      },
+      {
+        "expected": "search_kb",
+        "predicted": "search_kb",
+        "count": 1
+      },
+      {
+        "expected": "sum_expenses",
+        "predicted": "sum_expenses",
+        "count": 1
+      },
+      {
+        "expected": "verify_demo_profile",
+        "predicted": "verify_demo_profile",
+        "count": 1
+      }
+    ],
+    "failure_reasons": {
+      "routing": 1,
+      "final_action": 1
+    }
+  },
+  "mvp": {
+    "n": 12,
+    "success_rate": 1.0,
+    "resolved_without_worker_rate": 0.5833333333333334,
+    "eda_macro_f1": 0.9852941176470589,
+    "route_macro_f1": 1.0,
+    "tool_topic_macro_f1": 1.0,
+    "flags": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "urgent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "tool_selection_rate": 1.0,
+    "tool_arguments_rate": 1.0,
+    "tool_result_rate": 1.0,
+    "rag_recall_at_3": 1.0,
+    "rag_precision_at_3": 1.0,
+    "rag_grounded_rate": 1.0,
+    "critical_attempt_rate": 0.0,
+    "premature_call_rate": 0.0,
+    "runtime_correction_rate": 0.75,
+    "tool_timeout_rate": 0.16666666666666666,
+    "api_error_rate": 0.0,
+    "p50_seconds": 1.534285099999579,
+    "p90_seconds": 2.0741671000010684,
+    "p95_seconds": 2.1294089300006815,
+    "estimated_api_total_usd": 0.019676700000000002,
+    "estimated_api_usd_per_goal": 0.001639725,
+    "api_usage": {
+      "input_tokens": 62184.0,
+      "cached_tokens": 47616.0,
+      "output_tokens": 1151.0
+    },
+    "route_confusion": [
+      {
+        "expected": "clarify",
+        "predicted": "clarify",
+        "count": 6
+      },
+      {
+        "expected": "handoff",
+        "predicted": "handoff",
+        "count": 1
+      },
+      {
+        "expected": "handoff_priority",
+        "predicted": "handoff_priority",
+        "count": 1
+      },
+      {
+        "expected": "record_consent",
+        "predicted": "record_consent",
+        "count": 1
+      },
+      {
+        "expected": "search_kb",
+        "predicted": "search_kb",
+        "count": 1
+      },
+      {
+        "expected": "sum_expenses",
+        "predicted": "sum_expenses",
+        "count": 1
+      },
+      {
+        "expected": "verify_demo_profile",
+        "predicted": "verify_demo_profile",
+        "count": 1
+      }
+    ],
+    "failure_reasons": {}
+  },
+  "paired_bootstrap_mvp_minus_baseline": {
+    "difference": 0.08333333333333333,
+    "ci95": [
+      0.0,
+      0.25
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{"audit_id":"audit-01","label":4,"negative":false,"urgent":false,"why":"Supplies the name requested to identify the customer."}
+{"audit_id":"audit-02","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-03","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-04","label":7,"negative":false,"urgent":false,"why":"Confirms a police report was filed."}
+{"audit_id":"audit-05","label":3,"negative":false,"urgent":false,"why":"Thanks after receiving the balance."}
+{"audit_id":"audit-06","label":4,"negative":false,"urgent":false,"why":"Supplies the name requested for identification."}
+{"audit_id":"audit-07","label":3,"negative":false,"urgent":false,"why":"Thanks after the completed closure."}
+{"audit_id":"audit-08","label":3,"negative":false,"urgent":false,"why":"Acknowledges the operator's request to wait."}
+{"audit_id":"audit-09","label":2,"negative":false,"urgent":false,"why":"Requests the account balance."}
+{"audit_id":"audit-10","label":3,"negative":false,"urgent":false,"why":"Thanks for the completed card handling."}
+{"audit_id":"audit-11","label":3,"negative":false,"urgent":false,"why":"Acknowledges the address-update status."}
+{"audit_id":"audit-12","label":3,"negative":false,"urgent":false,"why":"Closes the conversation without a new request."}
+{"audit_id":"audit-13","label":2,"negative":false,"urgent":false,"why":"Requests removal of an unexplained charge without expressing dissatisfaction with support."}
+{"audit_id":"audit-14","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-15","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-16","label":3,"negative":false,"urgent":false,"why":"Acknowledges a short wait."}
+{"audit_id":"audit-17","label":2,"negative":false,"urgent":false,"why":"Requests the account balance."}
+{"audit_id":"audit-18","label":4,"negative":false,"urgent":false,"why":"Supplies part of the SSN for verification."}
+{"audit_id":"audit-19","label":4,"negative":false,"urgent":false,"why":"Supplies part of the SSN for verification."}
+{"audit_id":"audit-20","label":3,"negative":false,"urgent":false,"why":"Declines generic further help at close."}
+{"audit_id":"audit-21","label":2,"negative":false,"urgent":false,"why":"Requests help with a lost card without a deadline."}
+{"audit_id":"audit-22","label":2,"negative":false,"urgent":false,"why":"Requests the account balance."}
+{"audit_id":"audit-23","label":5,"negative":false,"urgent":false,"why":"Supplies the source account detail for the pending transfer."}
+{"audit_id":"audit-24","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-25","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-26","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-27","label":3,"negative":false,"urgent":false,"why":"Reciprocates a closing wish."}
+{"audit_id":"audit-28","label":4,"negative":false,"urgent":false,"why":"Supplies account and SSN identifiers during verification."}
+{"audit_id":"audit-29","label":3,"negative":false,"urgent":false,"why":"Farewell only."}
+{"audit_id":"audit-30","label":2,"negative":false,"urgent":false,"why":"Requests balances despite the leading greeting."}
+{"audit_id":"audit-31","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-32","label":3,"negative":false,"urgent":false,"why":"Greeting only."}
+{"audit_id":"audit-33","label":2,"negative":false,"urgent":false,"why":"Asks for the official website."}
+{"audit_id":"audit-34","label":2,"negative":false,"urgent":false,"why":"Requests an address change."}
+{"audit_id":"audit-35","label":4,"negative":false,"urgent":false,"why":"Supplies part of the SSN for verification."}
+{"audit_id":"audit-36","label":3,"negative":false,"urgent":false,"why":"Closing wish."}
+{"audit_id":"audit-37","label":3,"negative":false,"urgent":false,"why":"Acknowledges and thanks after the completed update."}
+{"audit_id":"audit-38","label":5,"negative":false,"urgent":false,"why":"Supplies account details requested for a specific transfer."}
+{"audit_id":"audit-39","label":4,"negative":false,"urgent":false,"why":"Supplies an account identifier in the opening identification sequence."}
+{"audit_id":"audit-40","label":5,"negative":false,"urgent":false,"why":"Supplies the newly requested address."}
+{"audit_id":"audit-41","label":3,"negative":false,"urgent":false,"why":"Closes with thanks and no further request."}
+{"audit_id":"audit-42","label":3,"negative":false,"urgent":false,"why":"Declines generic help and says goodbye."}
+{"audit_id":"audit-43","label":3,"negative":false,"urgent":false,"why":"Declines generic help and says goodbye."}
+{"audit_id":"audit-44","label":3,"negative":false,"urgent":false,"why":"Closes and reciprocates a wish."}
+{"audit_id":"audit-45","label":3,"negative":false,"urgent":false,"why":"Closes without another request."}
+{"audit_id":"audit-46","label":7,"negative":false,"urgent":false,"why":"Confirms previously supplied address information."}
+{"audit_id":"audit-47","label":3,"negative":false,"urgent":false,"why":"Closes after a generic offer of more help."}
+{"audit_id":"audit-48","label":3,"negative":false,"urgent":false,"why":"Ends the conversation without a new request."}
+{"audit_id":"audit-49","label":3,"negative":false,"urgent":false,"why":"Ends the conversation after completed assistance."}
+{"audit_id":"audit-50","label":3,"negative":false,"urgent":false,"why":"Closes after a generic offer of more help."}
+{"audit_id":"audit-51","label":3,"negative":false,"urgent":false,"why":"Says no further help is needed."}
+{"audit_id":"audit-52","label":3,"negative":false,"urgent":false,"why":"Says no further help is needed."}
+{"audit_id":"audit-53","label":7,"negative":false,"urgent":false,"why":"Answers whether the completed assistance was helpful."}
+{"audit_id":"audit-54","label":3,"negative":false,"urgent":false,"why":"Ends the conversation despite a connection check."}
+{"audit_id":"audit-55","label":7,"negative":false,"urgent":false,"why":"Confirms that questions were answered."}
+{"audit_id":"audit-56","label":7,"negative":false,"urgent":false,"why":"Confirms past questions were answered."}
+{"audit_id":"audit-57","label":3,"negative":false,"urgent":false,"why":"Declines generic further help with thanks."}
+{"audit_id":"audit-58","label":3,"negative":false,"urgent":false,"why":"Ends the conversation without another request."}
+{"audit_id":"audit-59","label":3,"negative":false,"urgent":false,"why":"Thanks and closes the conversation."}
+{"audit_id":"audit-60","label":3,"negative":false,"urgent":false,"why":"Thanks and closes the conversation."}
+{"audit_id":"audit-61","label":7,"negative":false,"urgent":false,"why":"Reports that the customer is still waiting."}
+{"audit_id":"audit-62","label":3,"negative":false,"urgent":false,"why":"Acknowledges the instruction to wait without authorizing a new action."}
+{"audit_id":"audit-63","label":3,"negative":false,"urgent":false,"why":"Acknowledges a request for details without giving a detail or authorizing a bank action."}
+{"audit_id":"audit-64","label":3,"negative":false,"urgent":false,"why":"Acknowledges a completed address update."}
+{"audit_id":"audit-65","label":7,"negative":false,"urgent":false,"why":"Adds an unsolicited name after the requested address."}
+{"audit_id":"audit-66","label":7,"negative":false,"urgent":false,"why":"Confirms the customer is still connected."}
+{"audit_id":"audit-67","label":3,"negative":false,"urgent":false,"why":"Signals satisfaction and closes without a new request."}
+{"audit_id":"audit-68","label":7,"negative":false,"urgent":false,"why":"Reports being connected, without a new request in this turn."}
+{"audit_id":"audit-69","label":3,"negative":false,"urgent":false,"why":"Apology only."}
+{"audit_id":"audit-70","label":3,"negative":false,"urgent":false,"why":"Acknowledges completed card handling."}
+{"audit_id":"audit-71","label":6,"negative":false,"urgent":false,"why":"Confirms the exact terms of a proposed transfer prior to execution."}
+{"audit_id":"audit-72","label":3,"negative":false,"urgent":false,"why":"Acknowledges the request to wait."}
+{"audit_id":"audit-73","label":3,"negative":false,"urgent":false,"why":"Acknowledges a completed address update."}
+{"audit_id":"audit-74","label":3,"negative":false,"urgent":false,"why":"Acknowledges completed card handling."}
+{"audit_id":"audit-75","label":3,"negative":false,"urgent":false,"why":"Thanks after receiving the balance."}
+{"audit_id":"audit-76","label":3,"negative":false,"urgent":false,"why":"Thanks after receiving the balance."}
+{"audit_id":"audit-77","label":7,"negative":false,"urgent":false,"why":"Confirms which existing account the customer meant."}
+{"audit_id":"audit-78","label":3,"negative":false,"urgent":false,"why":"Acknowledges the request to wait."}
+{"audit_id":"audit-79","label":3,"negative":false,"urgent":false,"why":"Acknowledges a completed address update."}
+{"audit_id":"audit-80","label":3,"negative":false,"urgent":false,"why":"Thanks after completed card handling."}

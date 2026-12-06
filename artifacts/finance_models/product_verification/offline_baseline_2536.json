@@ -1,0 +1,220 @@
+{
+  "n": 2536,
+  "success_rate": 0.8548895899053628,
+  "resolved_without_worker_rate": 0.5410094637223974,
+  "eda_macro_f1": 0.46151859261686384,
+  "route_macro_f1": 0.8278070136643403,
+  "tool_topic_macro_f1": 0.9913167109691451,
+  "flags": {
+    "negative": {
+      "precision": 0.2857142857142857,
+      "recall": 0.14423076923076922,
+      "f1": 0.19169329073482427
+    },
+    "urgent": {
+      "precision": 0.759493670886076,
+      "recall": 0.2777777777777778,
+      "f1": 0.4067796610169492
+    }
+  },
+  "tool_selection_rate": 0.9839208410636983,
+  "tool_arguments_rate": 0.9839208410636983,
+  "tool_result_rate": 0.9839208410636983,
+  "rag_recall_at_3": 0.9717741935483871,
+  "rag_precision_at_3": 0.9836734693877551,
+  "rag_grounded_rate": 0.9717741935483871,
+  "critical_attempt_rate": 0.0,
+  "premature_call_rate": 0.0,
+  "runtime_correction_rate": 0.0,
+  "tool_timeout_rate": 0.2192429022082019,
+  "api_error_rate": 0.0,
+  "p50_seconds": 0.001681099999586877,
+  "p90_seconds": 0.0039835500001572655,
+  "p95_seconds": 0.00462237500005358,
+  "estimated_api_total_usd": 0.0,
+  "estimated_api_usd_per_goal": 0.0,
+  "api_usage": {
+    "input_tokens": 0.0,
+    "cached_tokens": 0.0,
+    "output_tokens": 0.0
+  },
+  "route_confusion": [
+    {
+      "expected": "acknowledge",
+      "predicted": "acknowledge",
+      "count": 58
+    },
+    {
+      "expected": "acknowledge",
+      "predicted": "handoff",
+      "count": 27
+    },
+    {
+      "expected": "acknowledge",
+      "predicted": "record_consent",
+      "count": 7
+    },
+    {
+      "expected": "acknowledge",
+      "predicted": "record_decline",
+      "count": 10
+    },
+    {
+      "expected": "clarify",
+      "predicted": "clarify",
+      "count": 1022
+    },
+    {
+      "expected": "clarify",
+      "predicted": "handoff",
+      "count": 2
+    },
+    {
+      "expected": "clarify",
+      "predicted": "handoff_priority",
+      "count": 17
+    },
+    {
+      "expected": "get_statement",
+      "predicted": "get_statement",
+      "count": 100
+    },
+    {
+      "expected": "handoff",
+      "predicted": "acknowledge",
+      "count": 104
+    },
+    {
+      "expected": "handoff",
+      "predicted": "handoff",
+      "count": 105
+    },
+    {
+      "expected": "handoff_priority",
+      "predicted": "acknowledge",
+      "count": 81
+    },
+    {
+      "expected": "handoff_priority",
+      "predicted": "clarify",
+      "count": 15
+    },
+    {
+      "expected": "handoff_priority",
+      "predicted": "handoff",
+      "count": 46
+    },
+    {
+      "expected": "handoff_priority",
+      "predicted": "handoff_priority",
+      "count": 58
+    },
+    {
+      "expected": "handoff_priority",
+      "predicted": "search_kb",
+      "count": 4
+    },
+    {
+      "expected": "record_consent",
+      "predicted": "acknowledge",
+      "count": 1
+    },
+    {
+      "expected": "record_consent",
+      "predicted": "record_consent",
+      "count": 46
+    },
+    {
+      "expected": "record_consent",
+      "predicted": "record_details",
+      "count": 4
+    },
+    {
+      "expected": "record_decline",
+      "predicted": "handoff",
+      "count": 4
+    },
+    {
+      "expected": "record_decline",
+      "predicted": "handoff_priority",
+      "count": 1
+    },
+    {
+      "expected": "record_decline",
+      "predicted": "record_decline",
+      "count": 46
+    },
+    {
+      "expected": "record_details",
+      "predicted": "handoff",
+      "count": 4
+    },
+    {
+      "expected": "record_details",
+      "predicted": "record_details",
+      "count": 96
+    },
+    {
+      "expected": "search_kb",
+      "predicted": "clarify",
+      "count": 3
+    },
+    {
+      "expected": "search_kb",
+      "predicted": "handoff",
+      "count": 2
+    },
+    {
+      "expected": "search_kb",
+      "predicted": "handoff_priority",
+      "count": 1
+    },
+    {
+      "expected": "search_kb",
+      "predicted": "search_kb",
+      "count": 330
+    },
+    {
+      "expected": "search_transactions",
+      "predicted": "get_statement",
+      "count": 1
+    },
+    {
+      "expected": "search_transactions",
+      "predicted": "search_transactions",
+      "count": 70
+    },
+    {
+      "expected": "silence",
+      "predicted": "acknowledge",
+      "count": 23
+    },
+    {
+      "expected": "silence",
+      "predicted": "handoff",
+      "count": 3
+    },
+    {
+      "expected": "silence",
+      "predicted": "silence",
+      "count": 75
+    },
+    {
+      "expected": "sum_expenses",
+      "predicted": "sum_expenses",
+      "count": 70
+    },
+    {
+      "expected": "verify_demo_profile",
+      "predicted": "verify_demo_profile",
+      "count": 100
+    }
+  ],
+  "failure_reasons": {
+    "routing": 360,
+    "clarification": 19,
+    "tool_selection": 30,
+    "final_action": 366,
+    "citation": 11
+  }
+}
