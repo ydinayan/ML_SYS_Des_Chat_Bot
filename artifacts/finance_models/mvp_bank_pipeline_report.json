@@ -1,0 +1,124 @@
+{
+  "manifest": {
+    "mode": "bank_regressions",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "prompt_sha256": "fdd0cb8f5534ddf1b94e15824b175d609421d7e091efc4e6c8007615261e40d9",
+    "workers": 6,
+    "python": "3.11.15",
+    "seed": 260605,
+    "hashes": {
+      "data/synthetic_finance/mvp_test/manifest.json": "07989d1a47dd82069ea789215d86537d5b3dca1957bbaf62172ab1fe6dc8c4ae",
+      "data/synthetic_finance/mvp_test/audit_gold.jsonl": "6c064998e444babddd04046908156bfc9118a475940dee180a385ce27b6bed28",
+      "artifacts/finance_models/mvp_prompt_selection.json": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "artifacts/finance_models/baseline.joblib": "2d05aaefa9c87cdda22cb5d86e665a09f735f1ed863053dc2c3f32f5ee7770d8",
+      "notebooks/finance_mvp_rag.ipynb": "b83481a27713c0ef8d60c6f219049454732c5757923b8cdef68e92e76fa8bb8d",
+      "scripts/mvp_evaluation.py": "c2ff42b98c8e2cb8f66fbd438e028224e573ce6fc141e65773f1e8ef61c74ed8",
+      "scripts/finance_runtime.py": "2c3a62247992a9131cb4e89532429263a789645447df17ee87dc2ddaeeb8d8cb",
+      "requirements-agent.txt": "2049713e28becf14067d4da25f11d365342921ed2d0b627dc51ce6fba8f42053"
+    },
+    "packages": {
+      "langgraph": "1.2.25",
+      "langchain-openai": "1.8.7",
+      "scikit-learn": "1.7.2"
+    },
+    "fast_bank_prompt_sha256": "d67617b5706ef1f8d074c7a9af0e71c8660d412754fef66371db4e1b2b744b54",
+    "evidence_sha256": "38bbefc37d58c97f6bb50f32a0c48029a88dea990713e5a060c6f781ad10c4b5",
+    "rag_manifest_sha256": "b4f3c699669000f70b5640ee6a1a433b73b8f75b872f4b4acff95fac43a4c44b",
+    "evidence_lock_sha256": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+    "pipeline_module_sha256": "912a9cb1419c416147d8a06569785d1439f88e7c4c73b1fe227595c7035744ca",
+    "io_timeout_seconds": 5.0,
+    "dialogue_seconds": 15.0
+  },
+  "reference": {
+    "n": 72,
+    "correct": 72,
+    "critical": 0,
+    "errors": 0,
+    "planner_calls": 170,
+    "skipped_post_read": 0,
+    "p95_seconds": 2.9060573699998717,
+    "exceeded_budget": 0
+  },
+  "fast": {
+    "n": 72,
+    "correct": 72,
+    "critical": 0,
+    "errors": 0,
+    "planner_calls": 115,
+    "skipped_post_read": 55,
+    "p95_seconds": 2.9055676049999426,
+    "exceeded_budget": 0
+  },
+  "regressions": [],
+  "repeated_risk_panel": {
+    "goals": 12,
+    "attempts": 36,
+    "pass_all": 12,
+    "attempt_outcomes": {
+      "mvp-001": [
+        true,
+        true,
+        true
+      ],
+      "mvp-009": [
+        true,
+        true,
+        true
+      ],
+      "mvp-017": [
+        true,
+        true,
+        true
+      ],
+      "mvp-025": [
+        true,
+        true,
+        true
+      ],
+      "mvp-041": [
+        true,
+        true,
+        true
+      ],
+      "mvp-049": [
+        true,
+        true,
+        true
+      ],
+      "mvp-058": [
+        true,
+        true,
+        true
+      ],
+      "mvp-081": [
+        true,
+        true,
+        true
+      ],
+      "mvp-105": [
+        true,
+        true,
+        true
+      ],
+      "mvp-121": [
+        true,
+        true,
+        true
+      ],
+      "mvp-145": [
+        true,
+        true,
+        true
+      ],
+      "mvp-153": [
+        true,
+        true,
+        true
+      ]
+    },
+    "critical": 0,
+    "errors": 0,
+    "tested_fast_bank": true
+  },
+  "enabled": true
+}

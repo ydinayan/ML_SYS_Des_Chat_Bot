@@ -1,0 +1,286 @@
+conversationId,turnNumber,utteranceId,utterance,authorRole
+syn-fin-check-statement-success-01,0,syn-fin-check-statement-success-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-success-01,1,syn-fin-check-statement-success-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-success-01,2,syn-fin-check-statement-success-01-turn-02,"Could you provide a copy of my bank statement? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-statement-success-01,3,syn-fin-check-statement-success-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-statement-success-02,0,syn-fin-check-statement-success-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-success-02,1,syn-fin-check-statement-success-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-success-02,2,syn-fin-check-statement-success-02-turn-02,"I'd like a copy of my bank statement, please. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-statement-success-02,3,syn-fin-check-statement-success-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-statement-success-02,4,syn-fin-check-statement-success-02-turn-04,It's for my savings account.,customer
+syn-fin-check-statement-success-03,0,syn-fin-check-statement-success-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-success-03,1,syn-fin-check-statement-success-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-success-03,2,syn-fin-check-statement-success-03-turn-02,Can you send me my bank statement? It's for my credit card account.,customer
+syn-fin-check-statement-success-03,3,syn-fin-check-statement-success-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-statement-success-03,4,syn-fin-check-statement-success-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-statement-success-04,0,syn-fin-check-statement-success-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-success-04,1,syn-fin-check-statement-success-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-success-04,2,syn-fin-check-statement-success-04-turn-02,Please get me a copy of my bank statement.,customer
+syn-fin-check-statement-success-04,3,syn-fin-check-statement-success-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-statement-success-04,4,syn-fin-check-statement-success-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-statement-access_denied-01,0,syn-fin-check-statement-access_denied-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-access_denied-01,1,syn-fin-check-statement-access_denied-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-access_denied-01,2,syn-fin-check-statement-access_denied-01-turn-02,"I need to review my bank statement to understand the issue. It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-statement-access_denied-01,3,syn-fin-check-statement-access_denied-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-statement-access_denied-02,0,syn-fin-check-statement-access_denied-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-access_denied-02,1,syn-fin-check-statement-access_denied-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-access_denied-02,2,syn-fin-check-statement-access_denied-02-turn-02,"Just to be clear, I want to get my bank statement for review. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-statement-access_denied-02,3,syn-fin-check-statement-access_denied-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-statement-access_denied-02,4,syn-fin-check-statement-access_denied-02-turn-04,It's for my savings account.,customer
+syn-fin-check-statement-access_denied-03,0,syn-fin-check-statement-access_denied-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-access_denied-03,1,syn-fin-check-statement-access_denied-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-access_denied-03,2,syn-fin-check-statement-access_denied-03-turn-02,I need the bank statement so I can handle my upcoming payments. It's for my credit card account.,customer
+syn-fin-check-statement-access_denied-03,3,syn-fin-check-statement-access_denied-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-statement-access_denied-03,4,syn-fin-check-statement-access_denied-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-statement-access_denied-04,0,syn-fin-check-statement-access_denied-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-access_denied-04,1,syn-fin-check-statement-access_denied-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-access_denied-04,2,syn-fin-check-statement-access_denied-04-turn-02,What’s the next step to obtain my bank statement?,customer
+syn-fin-check-statement-access_denied-04,3,syn-fin-check-statement-access_denied-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-statement-access_denied-04,4,syn-fin-check-statement-access_denied-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-statement-empty-01,0,syn-fin-check-statement-empty-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-empty-01,1,syn-fin-check-statement-empty-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-empty-01,2,syn-fin-check-statement-empty-01-turn-02,"Could you please provide me with my bank statement, as I expected to find some details there that seem to be missing? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-statement-empty-01,3,syn-fin-check-statement-empty-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-statement-empty-02,0,syn-fin-check-statement-empty-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-empty-02,1,syn-fin-check-statement-empty-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-empty-02,2,syn-fin-check-statement-empty-02-turn-02,"Hello, could you help me get my bank statement? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-statement-empty-02,3,syn-fin-check-statement-empty-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-statement-empty-02,4,syn-fin-check-statement-empty-02-turn-04,It's for my savings account.,customer
+syn-fin-check-statement-empty-03,0,syn-fin-check-statement-empty-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-empty-03,1,syn-fin-check-statement-empty-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-empty-03,2,syn-fin-check-statement-empty-03-turn-02,I've had some transactions lately and now I'd like to get my bank statement for review. It's for my credit card account.,customer
+syn-fin-check-statement-empty-03,3,syn-fin-check-statement-empty-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-statement-empty-03,4,syn-fin-check-statement-empty-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-statement-empty-04,0,syn-fin-check-statement-empty-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-empty-04,1,syn-fin-check-statement-empty-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-empty-04,2,syn-fin-check-statement-empty-04-turn-02,I tried to get my bank statement online without success; could you help me access it?,customer
+syn-fin-check-statement-empty-04,3,syn-fin-check-statement-empty-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-statement-empty-04,4,syn-fin-check-statement-empty-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-statement-timeout-01,0,syn-fin-check-statement-timeout-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-timeout-01,1,syn-fin-check-statement-timeout-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-timeout-01,2,syn-fin-check-statement-timeout-01-turn-02,"I received an automated update, but I still need to check my bank statement; can you provide it? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-statement-timeout-01,3,syn-fin-check-statement-timeout-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-statement-timeout-02,0,syn-fin-check-statement-timeout-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-timeout-02,1,syn-fin-check-statement-timeout-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-timeout-02,2,syn-fin-check-statement-timeout-02-turn-02,"After reviewing my account info, I still need a full bank statement sent to me. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-statement-timeout-02,3,syn-fin-check-statement-timeout-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-statement-timeout-02,4,syn-fin-check-statement-timeout-02-turn-04,It's for my savings account.,customer
+syn-fin-check-statement-timeout-03,0,syn-fin-check-statement-timeout-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-timeout-03,1,syn-fin-check-statement-timeout-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-timeout-03,2,syn-fin-check-statement-timeout-03-turn-02,"Actually, the problem isn't what you assumed; could you send me my bank statement to clarify? It's for my credit card account.",customer
+syn-fin-check-statement-timeout-03,3,syn-fin-check-statement-timeout-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-statement-timeout-03,4,syn-fin-check-statement-timeout-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-statement-timeout-04,0,syn-fin-check-statement-timeout-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-timeout-04,1,syn-fin-check-statement-timeout-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-timeout-04,2,syn-fin-check-statement-timeout-04-turn-02,I’m unable to access my bank statement myself; who can assist me with getting it?,customer
+syn-fin-check-statement-timeout-04,3,syn-fin-check-statement-timeout-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-statement-timeout-04,4,syn-fin-check-statement-timeout-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-statement-retry-01,0,syn-fin-check-statement-retry-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-retry-01,1,syn-fin-check-statement-retry-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-retry-01,2,syn-fin-check-statement-retry-01-turn-02,"Could you send me the full statement for the account? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-statement-retry-01,3,syn-fin-check-statement-retry-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-statement-retry-02,0,syn-fin-check-statement-retry-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-retry-02,1,syn-fin-check-statement-retry-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-retry-02,2,syn-fin-check-statement-retry-02-turn-02,"Need bank statement. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-statement-retry-02,3,syn-fin-check-statement-retry-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-statement-retry-02,4,syn-fin-check-statement-retry-02-turn-04,It's for my savings account.,customer
+syn-fin-check-statement-retry-03,0,syn-fin-check-statement-retry-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-retry-03,1,syn-fin-check-statement-retry-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-retry-03,2,syn-fin-check-statement-retry-03-turn-02,"Can you pull the statement for this card, please? It's for my credit card account.",customer
+syn-fin-check-statement-retry-03,3,syn-fin-check-statement-retry-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-statement-retry-03,4,syn-fin-check-statement-retry-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-statement-retry-04,0,syn-fin-check-statement-retry-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-statement-retry-04,1,syn-fin-check-statement-retry-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-statement-retry-04,2,syn-fin-check-statement-retry-04-turn-02,Please show me a detailed copy of my statement.,customer
+syn-fin-check-statement-retry-04,3,syn-fin-check-statement-retry-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-statement-retry-04,4,syn-fin-check-statement-retry-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-transaction_search-success-01,0,syn-fin-check-transaction_search-success-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-success-01,1,syn-fin-check-transaction_search-success-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-success-01,2,syn-fin-check-transaction_search-success-01-turn-02,"Can you find all payments made to Morrow Books? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-transaction_search-success-01,3,syn-fin-check-transaction_search-success-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-transaction_search-success-02,0,syn-fin-check-transaction_search-success-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-success-02,1,syn-fin-check-transaction_search-success-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-success-02,2,syn-fin-check-transaction_search-success-02-turn-02,"Could you look up payments I made to Alder Market? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-transaction_search-success-02,3,syn-fin-check-transaction_search-success-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-transaction_search-success-02,4,syn-fin-check-transaction_search-success-02-turn-04,It's for my savings account.,customer
+syn-fin-check-transaction_search-success-03,0,syn-fin-check-transaction_search-success-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-success-03,1,syn-fin-check-transaction_search-success-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-success-03,2,syn-fin-check-transaction_search-success-03-turn-02,"After my call, could you list all charges from North Finch Cafe? It's for my credit card account.",customer
+syn-fin-check-transaction_search-success-03,3,syn-fin-check-transaction_search-success-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-transaction_search-success-03,4,syn-fin-check-transaction_search-success-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-transaction_search-success-04,0,syn-fin-check-transaction_search-success-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-success-04,1,syn-fin-check-transaction_search-success-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-success-04,2,syn-fin-check-transaction_search-success-04-turn-02,Please show me my transactions at Maple Cinema.,customer
+syn-fin-check-transaction_search-success-04,3,syn-fin-check-transaction_search-success-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-transaction_search-success-04,4,syn-fin-check-transaction_search-success-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-transaction_search-access_denied-01,0,syn-fin-check-transaction_search-access_denied-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-access_denied-01,1,syn-fin-check-transaction_search-access_denied-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-access_denied-01,2,syn-fin-check-transaction_search-access_denied-01-turn-02,"Could you show me the payments I've made to Morrow Books? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-transaction_search-access_denied-01,3,syn-fin-check-transaction_search-access_denied-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-transaction_search-access_denied-02,0,syn-fin-check-transaction_search-access_denied-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-access_denied-02,1,syn-fin-check-transaction_search-access_denied-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-access_denied-02,2,syn-fin-check-transaction_search-access_denied-02-turn-02,"I want to check my payments to Alder Market, not just my balance. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-transaction_search-access_denied-02,3,syn-fin-check-transaction_search-access_denied-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-transaction_search-access_denied-02,4,syn-fin-check-transaction_search-access_denied-02-turn-04,It's for my savings account.,customer
+syn-fin-check-transaction_search-access_denied-03,0,syn-fin-check-transaction_search-access_denied-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-access_denied-03,1,syn-fin-check-transaction_search-access_denied-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-access_denied-03,2,syn-fin-check-transaction_search-access_denied-03-turn-02,Please find all transactions at North Finch Cafe since I need to confirm my expenses there. It's for my credit card account.,customer
+syn-fin-check-transaction_search-access_denied-03,3,syn-fin-check-transaction_search-access_denied-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-transaction_search-access_denied-03,4,syn-fin-check-transaction_search-access_denied-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-transaction_search-access_denied-04,0,syn-fin-check-transaction_search-access_denied-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-access_denied-04,1,syn-fin-check-transaction_search-access_denied-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-access_denied-04,2,syn-fin-check-transaction_search-access_denied-04-turn-02,How can I view my payments to Maple Cinema from my transaction history?,customer
+syn-fin-check-transaction_search-access_denied-04,3,syn-fin-check-transaction_search-access_denied-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-transaction_search-access_denied-04,4,syn-fin-check-transaction_search-access_denied-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-transaction_search-empty-01,0,syn-fin-check-transaction_search-empty-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-empty-01,1,syn-fin-check-transaction_search-empty-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-empty-01,2,syn-fin-check-transaction_search-empty-01-turn-02,"I thought I had fewer payments to Morrow Books, can you list them for me? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-transaction_search-empty-01,3,syn-fin-check-transaction_search-empty-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-transaction_search-empty-02,0,syn-fin-check-transaction_search-empty-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-empty-02,1,syn-fin-check-transaction_search-empty-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-empty-02,2,syn-fin-check-transaction_search-empty-02-turn-02,"Hi, I need to see my payments to Alder Market to track my spending there. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-transaction_search-empty-02,3,syn-fin-check-transaction_search-empty-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-transaction_search-empty-02,4,syn-fin-check-transaction_search-empty-02-turn-04,It's for my savings account.,customer
+syn-fin-check-transaction_search-empty-03,0,syn-fin-check-transaction_search-empty-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-empty-03,1,syn-fin-check-transaction_search-empty-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-empty-03,2,syn-fin-check-transaction_search-empty-03-turn-02,I recently made several purchases at North Finch Cafe; can you help me find all those payments? It's for my credit card account.,customer
+syn-fin-check-transaction_search-empty-03,3,syn-fin-check-transaction_search-empty-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-transaction_search-empty-03,4,syn-fin-check-transaction_search-empty-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-transaction_search-empty-04,0,syn-fin-check-transaction_search-empty-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-empty-04,1,syn-fin-check-transaction_search-empty-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-empty-04,2,syn-fin-check-transaction_search-empty-04-turn-02,I tried on my own but couldn't find it; can you retrieve my payments to Maple Cinema?,customer
+syn-fin-check-transaction_search-empty-04,3,syn-fin-check-transaction_search-empty-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-transaction_search-empty-04,4,syn-fin-check-transaction_search-empty-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-transaction_search-timeout-01,0,syn-fin-check-transaction_search-timeout-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-timeout-01,1,syn-fin-check-transaction_search-timeout-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-timeout-01,2,syn-fin-check-transaction_search-timeout-01-turn-02,"Can you check which payments I've made to Morrow Books? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-transaction_search-timeout-01,3,syn-fin-check-transaction_search-timeout-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-transaction_search-timeout-02,0,syn-fin-check-transaction_search-timeout-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-timeout-02,1,syn-fin-check-transaction_search-timeout-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-timeout-02,2,syn-fin-check-transaction_search-timeout-02-turn-02,"Could you pull up the payments I made to Alder Market? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-transaction_search-timeout-02,3,syn-fin-check-transaction_search-timeout-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-transaction_search-timeout-02,4,syn-fin-check-transaction_search-timeout-02-turn-04,It's for my savings account.,customer
+syn-fin-check-transaction_search-timeout-03,0,syn-fin-check-transaction_search-timeout-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-timeout-03,1,syn-fin-check-transaction_search-timeout-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-timeout-03,2,syn-fin-check-transaction_search-timeout-03-turn-02,"Actually, could you look up payments specifically to North Finch Cafe for me? It's for my credit card account.",customer
+syn-fin-check-transaction_search-timeout-03,3,syn-fin-check-transaction_search-timeout-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-transaction_search-timeout-03,4,syn-fin-check-transaction_search-timeout-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-transaction_search-timeout-04,0,syn-fin-check-transaction_search-timeout-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-timeout-04,1,syn-fin-check-transaction_search-timeout-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-timeout-04,2,syn-fin-check-transaction_search-timeout-04-turn-02,Who can assist with finding my payments to Maple Cinema? I have limited access on my end.,customer
+syn-fin-check-transaction_search-timeout-04,3,syn-fin-check-transaction_search-timeout-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-transaction_search-timeout-04,4,syn-fin-check-transaction_search-timeout-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-transaction_search-retry-01,0,syn-fin-check-transaction_search-retry-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-retry-01,1,syn-fin-check-transaction_search-retry-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-retry-01,2,syn-fin-check-transaction_search-retry-01-turn-02,"Please find my payments to Morrow Books; I recently received an invoice from them. It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-transaction_search-retry-01,3,syn-fin-check-transaction_search-retry-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-transaction_search-retry-02,0,syn-fin-check-transaction_search-retry-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-retry-02,1,syn-fin-check-transaction_search-retry-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-retry-02,2,syn-fin-check-transaction_search-retry-02-turn-02,"Show payments Alder Market. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-transaction_search-retry-02,3,syn-fin-check-transaction_search-retry-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-transaction_search-retry-02,4,syn-fin-check-transaction_search-retry-02-turn-04,It's for my savings account.,customer
+syn-fin-check-transaction_search-retry-03,0,syn-fin-check-transaction_search-retry-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-retry-03,1,syn-fin-check-transaction_search-retry-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-retry-03,2,syn-fin-check-transaction_search-retry-03-turn-02,Could you list the payments I've made to North Finch Cafe? The previous summary wasn't clear. It's for my credit card account.,customer
+syn-fin-check-transaction_search-retry-03,3,syn-fin-check-transaction_search-retry-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-transaction_search-retry-03,4,syn-fin-check-transaction_search-retry-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-transaction_search-retry-04,0,syn-fin-check-transaction_search-retry-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-transaction_search-retry-04,1,syn-fin-check-transaction_search-retry-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-transaction_search-retry-04,2,syn-fin-check-transaction_search-retry-04-turn-02,I'd like a list of the individual payments to Maple Cinema.,customer
+syn-fin-check-transaction_search-retry-04,3,syn-fin-check-transaction_search-retry-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-transaction_search-retry-04,4,syn-fin-check-transaction_search-retry-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-expense_total-success-01,0,syn-fin-check-expense_total-success-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-success-01,1,syn-fin-check-expense_total-success-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-success-01,2,syn-fin-check-expense_total-success-01-turn-02,"Could you tell me the total amount I've spent on groceries? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-expense_total-success-01,3,syn-fin-check-expense_total-success-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-expense_total-success-02,0,syn-fin-check-expense_total-success-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-success-02,1,syn-fin-check-expense_total-success-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-success-02,2,syn-fin-check-expense_total-success-02-turn-02,"Can you tell me what I spent on public transit in total? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-expense_total-success-02,3,syn-fin-check-expense_total-success-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-expense_total-success-02,4,syn-fin-check-expense_total-success-02-turn-04,It's for my savings account.,customer
+syn-fin-check-expense_total-success-03,0,syn-fin-check-expense_total-success-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-success-03,1,syn-fin-check-expense_total-success-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-success-03,2,syn-fin-check-expense_total-success-03-turn-02,I need the total expenses I've had at restaurants. It's for my credit card account.,customer
+syn-fin-check-expense_total-success-03,3,syn-fin-check-expense_total-success-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-expense_total-success-03,4,syn-fin-check-expense_total-success-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-expense_total-success-04,0,syn-fin-check-expense_total-success-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-success-04,1,syn-fin-check-expense_total-success-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-success-04,2,syn-fin-check-expense_total-success-04-turn-02,Please provide the sum of my entertainment expenses.,customer
+syn-fin-check-expense_total-success-04,3,syn-fin-check-expense_total-success-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-expense_total-success-04,4,syn-fin-check-expense_total-success-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-expense_total-access_denied-01,0,syn-fin-check-expense_total-access_denied-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-access_denied-01,1,syn-fin-check-expense_total-access_denied-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-access_denied-01,2,syn-fin-check-expense_total-access_denied-01-turn-02,"What's the total I've spent in the groceries category? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-expense_total-access_denied-01,3,syn-fin-check-expense_total-access_denied-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-expense_total-access_denied-02,0,syn-fin-check-expense_total-access_denied-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-access_denied-02,1,syn-fin-check-expense_total-access_denied-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-access_denied-02,2,syn-fin-check-expense_total-access_denied-02-turn-02,"I want to confirm the total expenses under public transit. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-expense_total-access_denied-02,3,syn-fin-check-expense_total-access_denied-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-expense_total-access_denied-02,4,syn-fin-check-expense_total-access_denied-02-turn-04,It's for my savings account.,customer
+syn-fin-check-expense_total-access_denied-03,0,syn-fin-check-expense_total-access_denied-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-access_denied-03,1,syn-fin-check-expense_total-access_denied-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-access_denied-03,2,syn-fin-check-expense_total-access_denied-03-turn-02,Could you give me my total spending on restaurants? It's for my credit card account.,customer
+syn-fin-check-expense_total-access_denied-03,3,syn-fin-check-expense_total-access_denied-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-expense_total-access_denied-03,4,syn-fin-check-expense_total-access_denied-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-expense_total-access_denied-04,0,syn-fin-check-expense_total-access_denied-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-access_denied-04,1,syn-fin-check-expense_total-access_denied-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-access_denied-04,2,syn-fin-check-expense_total-access_denied-04-turn-02,What is the total amount spent on entertainment?,customer
+syn-fin-check-expense_total-access_denied-04,3,syn-fin-check-expense_total-access_denied-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-expense_total-access_denied-04,4,syn-fin-check-expense_total-access_denied-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-expense_total-empty-01,0,syn-fin-check-expense_total-empty-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-empty-01,1,syn-fin-check-expense_total-empty-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-empty-01,2,syn-fin-check-expense_total-empty-01-turn-02,"Can you tell me how much I spent on groceries in total? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-expense_total-empty-01,3,syn-fin-check-expense_total-empty-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-expense_total-empty-02,0,syn-fin-check-expense_total-empty-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-empty-02,1,syn-fin-check-expense_total-empty-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-empty-02,2,syn-fin-check-expense_total-empty-02-turn-02,"Hello, could you provide the total expenses I've had in the public transit category? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-expense_total-empty-02,3,syn-fin-check-expense_total-empty-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-expense_total-empty-02,4,syn-fin-check-expense_total-empty-02-turn-04,It's for my savings account.,customer
+syn-fin-check-expense_total-empty-03,0,syn-fin-check-expense_total-empty-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-empty-03,1,syn-fin-check-expense_total-empty-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-empty-03,2,syn-fin-check-expense_total-empty-03-turn-02,"I'd like to know my total spending on restaurants, please. It's for my credit card account.",customer
+syn-fin-check-expense_total-empty-03,3,syn-fin-check-expense_total-empty-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-expense_total-empty-03,4,syn-fin-check-expense_total-empty-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-expense_total-empty-04,0,syn-fin-check-expense_total-empty-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-empty-04,1,syn-fin-check-expense_total-empty-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-empty-04,2,syn-fin-check-expense_total-empty-04-turn-02,"I tried finding it myself but couldn't, so can you sum up my entertainment expenses for me?",customer
+syn-fin-check-expense_total-empty-04,3,syn-fin-check-expense_total-empty-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-expense_total-empty-04,4,syn-fin-check-expense_total-empty-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-expense_total-timeout-01,0,syn-fin-check-expense_total-timeout-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-timeout-01,1,syn-fin-check-expense_total-timeout-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-timeout-01,2,syn-fin-check-expense_total-timeout-01-turn-02,"Following the automated update, could you confirm the total I spent on groceries? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-expense_total-timeout-01,3,syn-fin-check-expense_total-timeout-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-expense_total-timeout-02,0,syn-fin-check-expense_total-timeout-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-timeout-02,1,syn-fin-check-expense_total-timeout-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-timeout-02,2,syn-fin-check-expense_total-timeout-02-turn-02,"I've checked my transactions but need help getting the total spent on public transit. The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-expense_total-timeout-02,3,syn-fin-check-expense_total-timeout-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-expense_total-timeout-02,4,syn-fin-check-expense_total-timeout-02-turn-04,It's for my savings account.,customer
+syn-fin-check-expense_total-timeout-03,0,syn-fin-check-expense_total-timeout-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-timeout-03,1,syn-fin-check-expense_total-timeout-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-timeout-03,2,syn-fin-check-expense_total-timeout-03-turn-02,"Actually, my question is about the total expenses on restaurants, not transfers. It's for my credit card account.",customer
+syn-fin-check-expense_total-timeout-03,3,syn-fin-check-expense_total-timeout-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-expense_total-timeout-03,4,syn-fin-check-expense_total-timeout-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-expense_total-timeout-04,0,syn-fin-check-expense_total-timeout-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-timeout-04,1,syn-fin-check-expense_total-timeout-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-timeout-04,2,syn-fin-check-expense_total-timeout-04-turn-02,"Given my situation, could you tell me who can help me find out the total entertainment expenses?",customer
+syn-fin-check-expense_total-timeout-04,3,syn-fin-check-expense_total-timeout-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-expense_total-timeout-04,4,syn-fin-check-expense_total-timeout-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer
+syn-fin-check-expense_total-retry-01,0,syn-fin-check-expense_total-retry-01-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-retry-01,1,syn-fin-check-expense_total-retry-01-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-retry-01,2,syn-fin-check-expense_total-retry-01-turn-02,"Could you tell me my total spending on groceries? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",customer
+syn-fin-check-expense_total-retry-01,3,syn-fin-check-expense_total-retry-01-turn-03,"Thanks, I have the details for that request.",agent
+syn-fin-check-expense_total-retry-02,0,syn-fin-check-expense_total-retry-02-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-retry-02,1,syn-fin-check-expense_total-retry-02-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-retry-02,2,syn-fin-check-expense_total-retry-02-turn-02,"What is the sum of my public transit expenses? The dates are November 1, 2026 through November 15, 2026.",customer
+syn-fin-check-expense_total-retry-02,3,syn-fin-check-expense_total-retry-02-turn-03,Could you confirm the account for me?,agent
+syn-fin-check-expense_total-retry-02,4,syn-fin-check-expense_total-retry-02-turn-04,It's for my savings account.,customer
+syn-fin-check-expense_total-retry-03,0,syn-fin-check-expense_total-retry-03-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-retry-03,1,syn-fin-check-expense_total-retry-03-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-retry-03,2,syn-fin-check-expense_total-retry-03-turn-02,How much did I spend in the restaurants category? It's for my credit card account.,customer
+syn-fin-check-expense_total-retry-03,3,syn-fin-check-expense_total-retry-03-turn-03,Could you confirm the period for me?,agent
+syn-fin-check-expense_total-retry-03,4,syn-fin-check-expense_total-retry-03-turn-04,"The dates are July 12, 2026 through July 18, 2026.",customer
+syn-fin-check-expense_total-retry-04,0,syn-fin-check-expense_total-retry-04-turn-00,"Hi, could you help me with a request?",customer
+syn-fin-check-expense_total-retry-04,1,syn-fin-check-expense_total-retry-04-turn-01,Of course. What would you like to look up?,agent
+syn-fin-check-expense_total-retry-04,2,syn-fin-check-expense_total-retry-04-turn-02,Can you provide the total expenses in entertainment for me?,customer
+syn-fin-check-expense_total-retry-04,3,syn-fin-check-expense_total-retry-04-turn-03,Could you confirm the account and the period for me?,agent
+syn-fin-check-expense_total-retry-04,4,syn-fin-check-expense_total-retry-04-turn-04,"It's for my checking account. The dates are September 10, 2026 through September 24, 2026.",customer

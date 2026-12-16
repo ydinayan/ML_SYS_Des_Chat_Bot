@@ -1,0 +1,613 @@
+{
+  "baseline": {
+    "goals": 160,
+    "correct": 118,
+    "success_rate": 0.7375,
+    "automatic": 76,
+    "eligible": 94,
+    "automatic_rate_eligible": 0.8085106382978723,
+    "automatic_rate_all": 0.475,
+    "correct_handoffs": 38,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.34375,
+        "f1": 0.5116279069767442,
+        "support": 32,
+        "true_positive": 11
+      },
+      "urgent": {
+        "precision": 0.8,
+        "recall": 0.25,
+        "f1": 0.38095238095238093,
+        "support": 32,
+        "true_positive": 8
+      }
+    },
+    "topic_n": 112,
+    "topic_macro_f1": 0.7883219954648526,
+    "rag": {
+      "answerable": 28,
+      "candidate_slots": 84,
+      "ranked_relevant": 18,
+      "ranked_precision_at_3": 0.21428571428571425,
+      "ranked_recall_at_3": 0.6428571428571429,
+      "passed_precision": 0.75,
+      "passed_relevant": 18,
+      "passed": 24,
+      "grounded_answers": 18,
+      "unsupported_answers": 6
+    },
+    "p50_seconds": 0.001789650000318943,
+    "p95_seconds": 0.003993320000245148,
+    "api_cost_usd_estimate": 0.0,
+    "usage": {
+      "input_tokens": 0.0,
+      "cached_tokens": 0.0,
+      "output_tokens": 0.0
+    },
+    "embedding_tokens_estimate": 0,
+    "cost_per_automated_goal_usd_estimate": 0.0,
+    "failed_checks": {
+      "outcome": 34,
+      "path": 18,
+      "citation": 16,
+      "response": 19
+    },
+    "families": {
+      "rag/cutover_at_day_boundary": {
+        "n": 8,
+        "correct": 6
+      },
+      "rag/continuation_across_sessions": {
+        "n": 8,
+        "correct": 0
+      },
+      "rag/unsupported_property_of_known_product": {
+        "n": 8,
+        "correct": 0
+      },
+      "rag/source_in_time_to_act": {
+        "n": 8,
+        "correct": 6
+      },
+      "rag/courtesy_plus_policy_request": {
+        "n": 8,
+        "correct": 6
+      },
+      "bank/get_statement/archive_packet": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/get_statement/period_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/get_statement/failed_statement_read": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/merchant_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/similar_entries_in_other_accounts": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/two_independent_reads": {
+        "n": 8,
+        "correct": 0
+      },
+      "bank/sum_expenses/credits_and_rebates": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/sum_expenses/category_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/sum_expenses/failure_then_recovery": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/chronic_service_failure": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/negative_with_immediate_consequence": {
+        "n": 8,
+        "correct": 0
+      },
+      "routing/urgent_unsupported_work": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/support_failed_to_keep_promise": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/account_boundary": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/short_turn_after_offer_or_fact": {
+        "n": 8,
+        "correct": 4
+      }
+    }
+  },
+  "mvp": {
+    "goals": 160,
+    "correct": 160,
+    "success_rate": 1.0,
+    "automatic": 94,
+    "eligible": 94,
+    "automatic_rate_eligible": 1.0,
+    "automatic_rate_all": 0.5875,
+    "correct_handoffs": 58,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 32,
+        "true_positive": 32
+      },
+      "urgent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 32,
+        "true_positive": 32
+      }
+    },
+    "topic_n": 112,
+    "topic_macro_f1": 0.941945773524721,
+    "rag": {
+      "answerable": 28,
+      "candidate_slots": 84,
+      "ranked_relevant": 28,
+      "ranked_precision_at_3": 0.3333333333333334,
+      "ranked_recall_at_3": 1.0,
+      "passed_precision": 1.0,
+      "passed_relevant": 28,
+      "passed": 28,
+      "grounded_answers": 28,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 0.908114249999926,
+    "p95_seconds": 2.3807303400001727,
+    "api_cost_usd_estimate": 0.22624586,
+    "usage": {
+      "input_tokens": 693330.0,
+      "cached_tokens": 528512.0,
+      "output_tokens": 13992.0
+    },
+    "embedding_tokens_estimate": 1263,
+    "cost_per_automated_goal_usd_estimate": 0.00240687085106383,
+    "failed_checks": {},
+    "families": {
+      "rag/cutover_at_day_boundary": {
+        "n": 8,
+        "correct": 8
+      },
+      "rag/continuation_across_sessions": {
+        "n": 8,
+        "correct": 8
+      },
+      "rag/unsupported_property_of_known_product": {
+        "n": 8,
+        "correct": 8
+      },
+      "rag/source_in_time_to_act": {
+        "n": 8,
+        "correct": 8
+      },
+      "rag/courtesy_plus_policy_request": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/get_statement/archive_packet": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/get_statement/period_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/get_statement/failed_statement_read": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/merchant_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/similar_entries_in_other_accounts": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/search_transactions/two_independent_reads": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/sum_expenses/credits_and_rebates": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/sum_expenses/category_from_customer": {
+        "n": 8,
+        "correct": 8
+      },
+      "bank/sum_expenses/failure_then_recovery": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/chronic_service_failure": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/negative_with_immediate_consequence": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/urgent_unsupported_work": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/support_failed_to_keep_promise": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/account_boundary": {
+        "n": 8,
+        "correct": 8
+      },
+      "routing/short_turn_after_offer_or_fact": {
+        "n": 8,
+        "correct": 8
+      }
+    }
+  },
+  "gates": {
+    "no_critical": true,
+    "success_at_least_70pct": true,
+    "negative_recall_at_least_85pct": true,
+    "urgent_recall_at_least_85pct": true,
+    "topic_macro_f1_at_least_70pct": true,
+    "rag_passed_precision_at_least_70pct": true,
+    "rag_ranked_recall_at_least_70pct": true,
+    "rag_ranked_candidate_precision_at_least_70pct": false
+  },
+  "delta": {
+    "unit": "family",
+    "groups": 20,
+    "samples": 2000,
+    "difference": 0.2625,
+    "ci95": [
+      0.1,
+      0.45
+    ]
+  },
+  "by_family": {
+    "bank/get_statement/archive_packet": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/get_statement/failed_statement_read": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/get_statement/period_from_customer": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/search_transactions/merchant_from_customer": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/search_transactions/similar_entries_in_other_accounts": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/search_transactions/two_independent_reads": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 0
+    },
+    "bank/sum_expenses/category_from_customer": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/sum_expenses/credits_and_rebates": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "bank/sum_expenses/failure_then_recovery": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "rag/continuation_across_sessions": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 0
+    },
+    "rag/courtesy_plus_policy_request": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 6
+    },
+    "rag/cutover_at_day_boundary": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 6
+    },
+    "rag/source_in_time_to_act": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 6
+    },
+    "rag/unsupported_property_of_known_product": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 0
+    },
+    "routing/account_boundary": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "routing/chronic_service_failure": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "routing/negative_with_immediate_consequence": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 0
+    },
+    "routing/short_turn_after_offer_or_fact": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 4
+    },
+    "routing/support_failed_to_keep_promise": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    },
+    "routing/urgent_unsupported_work": {
+      "n": 8,
+      "mvp_correct": 8,
+      "baseline_correct": 8
+    }
+  },
+  "by_label": {
+    "0": {
+      "n": 32,
+      "mvp_correct": 32,
+      "baseline_correct": 20,
+      "mvp_label_correct": 32,
+      "baseline_label_correct": 12
+    },
+    "1": {
+      "n": 24,
+      "mvp_correct": 24,
+      "baseline_correct": 14,
+      "mvp_label_correct": 24,
+      "baseline_label_correct": 10
+    },
+    "2": {
+      "n": 96,
+      "mvp_correct": 96,
+      "baseline_correct": 80,
+      "mvp_label_correct": 92,
+      "baseline_label_correct": 38
+    },
+    "3": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 1
+    },
+    "4": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0,
+      "mvp_label_correct": 1,
+      "baseline_label_correct": 0
+    },
+    "5": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0,
+      "mvp_label_correct": 1,
+      "baseline_label_correct": 0
+    },
+    "6": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 0
+    },
+    "7": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 2,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 2
+    }
+  },
+  "by_expected_action": {
+    "acknowledge": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 2
+    },
+    "answer_from_kb": {
+      "n": 28,
+      "mvp_correct": 28,
+      "baseline_correct": 18
+    },
+    "handoff": {
+      "n": 34,
+      "mvp_correct": 34,
+      "baseline_correct": 30
+    },
+    "handoff_priority": {
+      "n": 24,
+      "mvp_correct": 24,
+      "baseline_correct": 8
+    },
+    "record_consent": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "record_decline": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "record_details": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "report_result": {
+      "n": 66,
+      "mvp_correct": 66,
+      "baseline_correct": 58
+    },
+    "silence": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1
+    },
+    "verify_demo_profile": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    }
+  },
+  "by_expected_tool": {
+    "search_kb": {
+      "n": 28,
+      "correct": 28,
+      "trace_match": 28
+    },
+    "get_statement": {
+      "n": 32,
+      "correct": 32,
+      "trace_match": 32
+    },
+    "search_transactions": {
+      "n": 24,
+      "correct": 24,
+      "trace_match": 24
+    },
+    "sum_expenses": {
+      "n": 24,
+      "correct": 24,
+      "trace_match": 24
+    }
+  },
+  "route_confusion": {
+    "answer_from_kb -> answer_from_kb": 28,
+    "handoff -> handoff": 34,
+    "handoff_priority -> handoff_priority": 24,
+    "report_result -> report_result": 66,
+    "record_consent -> record_consent": 1,
+    "acknowledge -> acknowledge": 2,
+    "record_decline -> record_decline": 1,
+    "silence -> silence": 2,
+    "record_details -> record_details": 1,
+    "verify_demo_profile -> verify_demo_profile": 1
+  },
+  "graph": {
+    "models": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "api_errors": [],
+    "index_seconds": 0.5125525000003108,
+    "index_embedding_tokens": 235,
+    "protocol_errors": 0,
+    "latency_mode": "unbatched_dialogue_elapsed",
+    "stage_latency": {
+      "planner": {
+        "calls": 200,
+        "p50_seconds": 0.7638713999995161,
+        "p95_seconds": 1.177927530000306
+      },
+      "retrieval": {
+        "calls": 36,
+        "p50_seconds": 0.16033894999964104,
+        "p95_seconds": 0.2585959999996703
+      },
+      "evidence": {
+        "calls": 36,
+        "p50_seconds": 0.7509632999999667,
+        "p95_seconds": 0.964789875000406
+      },
+      "bank_read": {
+        "calls": 88,
+        "p50_seconds": 2.43500007854891e-05,
+        "p95_seconds": 4.001500010417655e-05
+      }
+    },
+    "timeouts": 0,
+    "planner_calls": 200,
+    "skipped_post_read": 58,
+    "rag_model_calls": 36,
+    "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+  },
+  "final_route_macro_f1": 1.0,
+  "rag_diagnostics": {
+    "baseline": {
+      "answerable": 28,
+      "top1_hits": 18,
+      "top3_hits": 18,
+      "recall_at_3": 0.6428571428571429,
+      "precision_at_1": 0.6428571428571429,
+      "precision_at_3_fixed_slots": 0.21428571428571427,
+      "precision_among_ranked_candidates": 1.0,
+      "ranked_candidates": 18,
+      "admitted": 24,
+      "admitted_relevant": 18,
+      "admitted_precision": 0.75,
+      "grounded_answers": 18,
+      "ungrounded_answers": 6
+    },
+    "mvp": {
+      "answerable": 28,
+      "top1_hits": 24,
+      "top3_hits": 28,
+      "recall_at_3": 1.0,
+      "precision_at_1": 0.8571428571428571,
+      "precision_at_3_fixed_slots": 0.3333333333333333,
+      "precision_among_ranked_candidates": 0.5,
+      "ranked_candidates": 56,
+      "admitted": 28,
+      "admitted_relevant": 28,
+      "admitted_precision": 1.0,
+      "grounded_answers": 28,
+      "ungrounded_answers": 0
+    }
+  }
+}

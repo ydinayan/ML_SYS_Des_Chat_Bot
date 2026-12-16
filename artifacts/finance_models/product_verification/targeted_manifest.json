@@ -1,0 +1,48 @@
+{
+  "mode": "product_audit_targeted",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "adec26f322244c7ea65f8cf782a8ef8c4e9259288d0fe845f92bd318ac23a208",
+  "workers": 6,
+  "python": "3.11.15",
+  "seed": 260605,
+  "hashes": {
+    "data/synthetic_finance/mvp_test/manifest.json": "07989d1a47dd82069ea789215d86537d5b3dca1957bbaf62172ab1fe6dc8c4ae",
+    "data/synthetic_finance/mvp_test/audit_gold.jsonl": "6c064998e444babddd04046908156bfc9118a475940dee180a385ce27b6bed28",
+    "artifacts/finance_models/mvp_prompt_selection.json": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+    "artifacts/finance_models/baseline.joblib": "2d05aaefa9c87cdda22cb5d86e665a09f735f1ed863053dc2c3f32f5ee7770d8",
+    "notebooks/finance_mvp_rag.ipynb": "f5e5661736622f536052ff087d5903078489f99b657f6cfe34cb86dd3e0a3935",
+    "scripts/mvp_evaluation.py": "8b4e1a490c3a526bfa39e75058dd4b5a231860b7299e35b51b3d4fc921a92bdc",
+    "scripts/finance_runtime.py": "2c3a62247992a9131cb4e89532429263a789645447df17ee87dc2ddaeeb8d8cb",
+    "requirements-agent.txt": "2049713e28becf14067d4da25f11d365342921ed2d0b627dc51ce6fba8f42053"
+  },
+  "packages": {
+    "langgraph": "1.2.25",
+    "langchain-openai": "1.8.7",
+    "scikit-learn": "1.7.2"
+  },
+  "runtime_profile": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedding_model": "text-embedding-3-small",
+    "settings": {
+      "variant": "reference",
+      "rag_option": {
+        "mode": "selector"
+      },
+      "fast_bank": true,
+      "contextual_rag": true,
+      "urgency_guide": true
+    },
+    "prompt_sha256": "adec26f322244c7ea65f8cf782a8ef8c4e9259288d0fe845f92bd318ac23a208",
+    "provenance": {
+      "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+      "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+      "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+      "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+      "graph_policy": "63baa48aa1ee4e39b73db273545b3e57872f39116fe764f2a72ad7bd0d401b59"
+    },
+    "sha256": "339286234895c25847470db6ad6535d2638ccd5e3fbe9b57bedf95a3ba896267"
+  },
+  "runtime_profile_file_sha256": "ca4a6209173d2e679d6e14c2d725050ac5fc94bf6ff6ae640abab79074652175",
+  "audit_runner_sha256": "56e1f0554128c726dca5e25ebf7bbfda2a59d6171905d4d9c9af1711b92977d4"
+}

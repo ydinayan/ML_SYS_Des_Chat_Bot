@@ -1,0 +1,19 @@
+{
+  "version": "hw4-before-review",
+  "base": "d3d767b",
+  "profile": "8268a04cfe06a9a6144ca6bf873c199555d6087b12267bf1f0461fc14fa6d155",
+  "sources": {
+    "scripts/finance_api.py": "c43818b410ad8a9e3679491ad2c17aa71cc673d4c99e01c9ddacbc306c04efda",
+    "scripts/finance_inference.py": "f9ed1a7b37dd1afbac5f228117029fe69283ca98e12120ed35859be549a64517",
+    "scripts/load_test_finance.py": "9ba730d231a1ebd40becbfdd523c0817d8a944ee73f4ad51b55c037d95f6d2a3",
+    "scripts/train_finance_baseline.py": "abb2e48cbc5c130eb6996eae25c176112d43a7245863cf2f33d3d7da2a6fb44d",
+    "scripts/test_finance_api.py": "ae52306d0000f13a5d27aea8b4eb56b789ada8b4abf24e5e0b843d38bee605a8",
+    "requirements-inference.txt": "e13164f732b8753ee5f1526a878356690cabb025351876b52f3672c154ead771"
+  },
+  "reports": {
+    "inference_agent.json": "026ad737072cde766ab74cecc5689dde35109fb42fe0ecb6ded2ec30bf7f748b",
+    "inference_agent_repeat.json": "68eda1a1a3077ba663d134a0502531c14236ac8576a8dba27a463806df8e2485",
+    "inference_load.json": "69c5159fb228f7559369c3ebdbeb66ddb6fcf4a7c3c9a9b8abb14ea5af77faf4",
+    "inference_load_repeat.json": "830643cef6fa9ce3f00c015a98fc68b9aa06b0eaf2e2212e9cd274af12a587b2"
+  }
+}

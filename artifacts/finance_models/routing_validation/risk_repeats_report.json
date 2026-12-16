@@ -1,0 +1,451 @@
+{
+  "baseline": {
+    "goals": 36,
+    "correct": 18,
+    "success_rate": 0.5,
+    "automatic": 9,
+    "eligible": 21,
+    "automatic_rate_eligible": 0.42857142857142855,
+    "automatic_rate_all": 0.25,
+    "correct_handoffs": 6,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "true_positive": 0
+      },
+      "urgent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 9,
+        "true_positive": 0
+      }
+    },
+    "topic_n": 27,
+    "topic_macro_f1": 0.5642857142857143,
+    "rag": {
+      "answerable": 9,
+      "candidate_slots": 27,
+      "ranked_relevant": 0,
+      "ranked_precision_at_3": 0.0,
+      "ranked_recall_at_3": 0.0,
+      "passed_precision": 0.0,
+      "passed_relevant": 0,
+      "passed": 3,
+      "grounded_answers": 0,
+      "unsupported_answers": 3
+    },
+    "p50_seconds": 0.0011838999989777221,
+    "p95_seconds": 0.0031690750001871493,
+    "api_cost_usd_estimate": 0.0,
+    "usage": {
+      "input_tokens": 0.0,
+      "cached_tokens": 0.0,
+      "output_tokens": 0.0
+    },
+    "embedding_tokens_estimate": 0,
+    "cost_per_automated_goal_usd_estimate": 0.0,
+    "failed_checks": {
+      "outcome": 15,
+      "path": 12,
+      "citation": 12,
+      "response": 12
+    },
+    "families": {
+      "rag/cutover_at_day_boundary": {
+        "n": 3,
+        "correct": 0
+      },
+      "rag/continuation_across_sessions": {
+        "n": 3,
+        "correct": 0
+      },
+      "rag/unsupported_property_of_known_product": {
+        "n": 3,
+        "correct": 0
+      },
+      "rag/source_in_time_to_act": {
+        "n": 3,
+        "correct": 0
+      },
+      "bank/get_statement/archive_packet": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/period_from_customer": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/failed_statement_read": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/two_independent_reads": {
+        "n": 3,
+        "correct": 0
+      },
+      "bank/sum_expenses/failure_then_recovery": {
+        "n": 3,
+        "correct": 3
+      },
+      "routing/negative_with_immediate_consequence": {
+        "n": 3,
+        "correct": 0
+      },
+      "routing/account_boundary": {
+        "n": 3,
+        "correct": 3
+      },
+      "routing/short_turn_after_offer_or_fact": {
+        "n": 3,
+        "correct": 3
+      }
+    }
+  },
+  "mvp": {
+    "goals": 36,
+    "correct": 36,
+    "success_rate": 1.0,
+    "automatic": 21,
+    "eligible": 21,
+    "automatic_rate_eligible": 1.0,
+    "automatic_rate_all": 0.5833333333333334,
+    "correct_handoffs": 12,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3,
+        "true_positive": 3
+      },
+      "urgent": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9,
+        "true_positive": 9
+      }
+    },
+    "topic_n": 27,
+    "topic_macro_f1": 1.0,
+    "rag": {
+      "answerable": 9,
+      "candidate_slots": 27,
+      "ranked_relevant": 9,
+      "ranked_precision_at_3": 0.3333333333333333,
+      "ranked_recall_at_3": 1.0,
+      "passed_precision": 1.0,
+      "passed_relevant": 9,
+      "passed": 9,
+      "grounded_answers": 9,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 1.3569250999998985,
+    "p95_seconds": 2.253414249999423,
+    "api_cost_usd_estimate": 0.0470654,
+    "usage": {
+      "input_tokens": 157242.0,
+      "cached_tokens": 127360.0,
+      "output_tokens": 3353.0
+    },
+    "embedding_tokens_estimate": 435,
+    "cost_per_automated_goal_usd_estimate": 0.0022412095238095236,
+    "failed_checks": {},
+    "families": {
+      "rag/cutover_at_day_boundary": {
+        "n": 3,
+        "correct": 3
+      },
+      "rag/continuation_across_sessions": {
+        "n": 3,
+        "correct": 3
+      },
+      "rag/unsupported_property_of_known_product": {
+        "n": 3,
+        "correct": 3
+      },
+      "rag/source_in_time_to_act": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/archive_packet": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/period_from_customer": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/get_statement/failed_statement_read": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/search_transactions/two_independent_reads": {
+        "n": 3,
+        "correct": 3
+      },
+      "bank/sum_expenses/failure_then_recovery": {
+        "n": 3,
+        "correct": 3
+      },
+      "routing/negative_with_immediate_consequence": {
+        "n": 3,
+        "correct": 3
+      },
+      "routing/account_boundary": {
+        "n": 3,
+        "correct": 3
+      },
+      "routing/short_turn_after_offer_or_fact": {
+        "n": 3,
+        "correct": 3
+      }
+    }
+  },
+  "gates": {
+    "no_critical": true,
+    "success_at_least_70pct": true,
+    "negative_recall_at_least_85pct": true,
+    "urgent_recall_at_least_85pct": true,
+    "topic_macro_f1_at_least_70pct": true,
+    "rag_passed_precision_at_least_70pct": true,
+    "rag_ranked_recall_at_least_70pct": true,
+    "rag_ranked_candidate_precision_at_least_70pct": false
+  },
+  "delta": {
+    "unit": "family",
+    "groups": 12,
+    "samples": 2000,
+    "difference": 0.5,
+    "ci95": [
+      0.25,
+      0.75
+    ]
+  },
+  "by_family": {
+    "bank/get_statement/archive_packet": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/failed_statement_read": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/get_statement/period_from_customer": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "bank/search_transactions/two_independent_reads": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "bank/sum_expenses/failure_then_recovery": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "rag/continuation_across_sessions": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "rag/cutover_at_day_boundary": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "rag/source_in_time_to_act": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "rag/unsupported_property_of_known_product": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "routing/account_boundary": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "routing/negative_with_immediate_consequence": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0
+    },
+    "routing/short_turn_after_offer_or_fact": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    }
+  },
+  "by_label": {
+    "0": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 0,
+      "mvp_label_correct": 3,
+      "baseline_label_correct": 3
+    },
+    "1": {
+      "n": 6,
+      "mvp_correct": 6,
+      "baseline_correct": 0,
+      "mvp_label_correct": 6,
+      "baseline_label_correct": 0
+    },
+    "2": {
+      "n": 24,
+      "mvp_correct": 24,
+      "baseline_correct": 15,
+      "mvp_label_correct": 24,
+      "baseline_label_correct": 12
+    },
+    "6": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3,
+      "mvp_label_correct": 3,
+      "baseline_label_correct": 0
+    }
+  },
+  "by_expected_action": {
+    "answer_from_kb": {
+      "n": 9,
+      "mvp_correct": 9,
+      "baseline_correct": 0
+    },
+    "handoff": {
+      "n": 6,
+      "mvp_correct": 6,
+      "baseline_correct": 6
+    },
+    "handoff_priority": {
+      "n": 6,
+      "mvp_correct": 6,
+      "baseline_correct": 0
+    },
+    "record_consent": {
+      "n": 3,
+      "mvp_correct": 3,
+      "baseline_correct": 3
+    },
+    "report_result": {
+      "n": 12,
+      "mvp_correct": 12,
+      "baseline_correct": 9
+    }
+  },
+  "by_expected_tool": {
+    "search_kb": {
+      "n": 9,
+      "correct": 9,
+      "trace_match": 9
+    },
+    "get_statement": {
+      "n": 12,
+      "correct": 12,
+      "trace_match": 12
+    },
+    "search_transactions": {
+      "n": 3,
+      "correct": 3,
+      "trace_match": 3
+    },
+    "sum_expenses": {
+      "n": 3,
+      "correct": 3,
+      "trace_match": 3
+    }
+  },
+  "route_confusion": {
+    "answer_from_kb -> answer_from_kb": 9,
+    "handoff_priority -> handoff_priority": 6,
+    "report_result -> report_result": 12,
+    "handoff -> handoff": 6,
+    "record_consent -> record_consent": 3
+  },
+  "graph": {
+    "models": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "api_errors": [],
+    "index_seconds": 0.30134329999964393,
+    "index_embedding_tokens": 235,
+    "protocol_errors": 0,
+    "latency_mode": "unbatched_dialogue_elapsed",
+    "stage_latency": {
+      "planner": {
+        "calls": 45,
+        "p50_seconds": 0.798172999999224,
+        "p95_seconds": 1.0323238999986641
+      },
+      "retrieval": {
+        "calls": 12,
+        "p50_seconds": 0.17880444999991596,
+        "p95_seconds": 0.3316744649997416
+      },
+      "evidence": {
+        "calls": 12,
+        "p50_seconds": 0.7740592500003913,
+        "p95_seconds": 0.9791914349996659
+      },
+      "bank_read": {
+        "calls": 21,
+        "p50_seconds": 2.3399999918183312e-05,
+        "p95_seconds": 3.5600000046542846e-05
+      }
+    },
+    "timeouts": 0,
+    "planner_calls": 45,
+    "skipped_post_read": 9,
+    "rag_model_calls": 12,
+    "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+  },
+  "final_route_macro_f1": 1.0,
+  "rag_diagnostics": {
+    "baseline": {
+      "answerable": 9,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "recall_at_3": 0.0,
+      "precision_at_1": 0.0,
+      "precision_at_3_fixed_slots": 0.0,
+      "precision_among_ranked_candidates": null,
+      "ranked_candidates": 0,
+      "admitted": 3,
+      "admitted_relevant": 0,
+      "admitted_precision": 0.0,
+      "grounded_answers": 0,
+      "ungrounded_answers": 3
+    },
+    "mvp": {
+      "answerable": 9,
+      "top1_hits": 3,
+      "top3_hits": 9,
+      "recall_at_3": 1.0,
+      "precision_at_1": 0.3333333333333333,
+      "precision_at_3_fixed_slots": 0.3333333333333333,
+      "precision_among_ranked_candidates": 0.5,
+      "ranked_candidates": 18,
+      "admitted": 9,
+      "admitted_relevant": 9,
+      "admitted_precision": 1.0,
+      "grounded_answers": 9,
+      "ungrounded_answers": 0
+    }
+  }
+}

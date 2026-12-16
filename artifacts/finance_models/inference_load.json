@@ -1,0 +1,67 @@
+{
+  "backend": "baseline",
+  "endpoint": "POST /predict",
+  "os": "Windows-10-10.0.26300-SP0",
+  "logical_cpus": 32,
+  "python": "3.11.9",
+  "warmup_per_level": 40,
+  "cases": 10,
+  "results": [
+    {
+      "clients": 1,
+      "requests": 5000,
+      "seconds": 8.751,
+      "success_rps": 571.36,
+      "technical_errors": 0,
+      "mismatches": 0,
+      "counts": {
+        "ok": 5000
+      },
+      "p50_ms": 1.65,
+      "p95_ms": 2.34,
+      "p99_ms": 2.73
+    },
+    {
+      "clients": 4,
+      "requests": 5000,
+      "seconds": 7.2923,
+      "success_rps": 685.66,
+      "technical_errors": 0,
+      "mismatches": 0,
+      "counts": {
+        "ok": 5000
+      },
+      "p50_ms": 5.75,
+      "p95_ms": 7.33,
+      "p99_ms": 8.4
+    },
+    {
+      "clients": 8,
+      "requests": 5000,
+      "seconds": 7.0466,
+      "success_rps": 709.56,
+      "technical_errors": 0,
+      "mismatches": 0,
+      "counts": {
+        "ok": 5000
+      },
+      "p50_ms": 11.21,
+      "p95_ms": 13.14,
+      "p99_ms": 14.57
+    },
+    {
+      "clients": 16,
+      "requests": 5000,
+      "seconds": 7.0459,
+      "success_rps": 709.63,
+      "technical_errors": 0,
+      "mismatches": 0,
+      "counts": {
+        "ok": 5000
+      },
+      "p50_ms": 22.16,
+      "p95_ms": 25.67,
+      "p99_ms": 33.81
+    }
+  ]
+}

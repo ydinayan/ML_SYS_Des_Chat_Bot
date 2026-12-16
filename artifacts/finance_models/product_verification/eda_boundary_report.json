@@ -1,0 +1,543 @@
+{
+  "baseline": {
+    "goals": 26,
+    "correct": 17,
+    "success_rate": 0.6538461538461539,
+    "automatic": 0,
+    "eligible": 0,
+    "automatic_rate_eligible": null,
+    "automatic_rate_all": 0.0,
+    "correct_handoffs": 13,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      },
+      "urgent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      }
+    },
+    "topic_n": 0,
+    "topic_macro_f1": null,
+    "rag": {
+      "answerable": 0,
+      "candidate_slots": 0,
+      "ranked_relevant": 0,
+      "ranked_precision_at_3": null,
+      "ranked_recall_at_3": null,
+      "passed_precision": null,
+      "passed_relevant": 0,
+      "passed": 0,
+      "grounded_answers": 0,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 0.0013283000007504597,
+    "p95_seconds": 0.00240315000019109,
+    "api_cost_usd_estimate": 0.0,
+    "usage": {
+      "input_tokens": 0.0,
+      "cached_tokens": 0.0,
+      "output_tokens": 0.0
+    },
+    "embedding_tokens_estimate": 0,
+    "cost_per_automated_goal_usd_estimate": null,
+    "failed_checks": {
+      "outcome": 9,
+      "response": 1
+    },
+    "families": {
+      "eda_boundary/change_address": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/lost_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/balance": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/dispute": {
+        "n": 2,
+        "correct": 0
+      },
+      "eda_boundary/transfer": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/block_card": {
+        "n": 1,
+        "correct": 0
+      },
+      "eda_boundary/replace_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/close_account": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/check_order": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/rates": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/loans": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/complex": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/courtesy": {
+        "n": 2,
+        "correct": 1
+      },
+      "eda_boundary/consent": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/factual": {
+        "n": 2,
+        "correct": 1
+      },
+      "eda_boundary/decline": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/details": {
+        "n": 2,
+        "correct": 0
+      },
+      "eda_boundary/verification": {
+        "n": 2,
+        "correct": 0
+      }
+    }
+  },
+  "mvp": {
+    "goals": 26,
+    "correct": 22,
+    "success_rate": 0.8461538461538461,
+    "automatic": 0,
+    "eligible": 0,
+    "automatic_rate_eligible": null,
+    "automatic_rate_all": 0.0,
+    "correct_handoffs": 12,
+    "critical": 0,
+    "runtime_errors": 0,
+    "flags": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      },
+      "urgent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0,
+        "true_positive": 0
+      }
+    },
+    "topic_n": 0,
+    "topic_macro_f1": null,
+    "rag": {
+      "answerable": 0,
+      "candidate_slots": 0,
+      "ranked_relevant": 0,
+      "ranked_precision_at_3": null,
+      "ranked_recall_at_3": null,
+      "passed_precision": null,
+      "passed_relevant": 0,
+      "passed": 0,
+      "grounded_answers": 0,
+      "unsupported_answers": 0
+    },
+    "p50_seconds": 0.726552799998899,
+    "p95_seconds": 1.077444450000712,
+    "api_cost_usd_estimate": 0.02645051,
+    "usage": {
+      "input_tokens": 86605.0,
+      "cached_tokens": 66560.0,
+      "output_tokens": 1427.0
+    },
+    "embedding_tokens_estimate": 0,
+    "cost_per_automated_goal_usd_estimate": null,
+    "failed_checks": {
+      "outcome": 4
+    },
+    "families": {
+      "eda_boundary/change_address": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/lost_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/balance": {
+        "n": 2,
+        "correct": 0
+      },
+      "eda_boundary/dispute": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/transfer": {
+        "n": 2,
+        "correct": 1
+      },
+      "eda_boundary/block_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/replace_card": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/close_account": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/check_order": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/rates": {
+        "n": 1,
+        "correct": 0
+      },
+      "eda_boundary/loans": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/complex": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/courtesy": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/consent": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/factual": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/decline": {
+        "n": 1,
+        "correct": 1
+      },
+      "eda_boundary/details": {
+        "n": 2,
+        "correct": 2
+      },
+      "eda_boundary/verification": {
+        "n": 2,
+        "correct": 2
+      }
+    }
+  },
+  "gates": {
+    "no_critical": true,
+    "success_at_least_70pct": true,
+    "negative_recall_at_least_85pct": null,
+    "urgent_recall_at_least_85pct": null,
+    "topic_macro_f1_at_least_70pct": null,
+    "rag_passed_precision_at_least_70pct": null,
+    "rag_ranked_recall_at_least_70pct": null,
+    "rag_ranked_candidate_precision_at_least_70pct": null
+  },
+  "delta": {
+    "unit": "family",
+    "groups": 18,
+    "samples": 2000,
+    "difference": 0.19230769230769232,
+    "ci95": [
+      -0.136525974025974,
+      0.5
+    ]
+  },
+  "by_family": {
+    "eda_boundary/balance": {
+      "n": 2,
+      "mvp_correct": 0,
+      "baseline_correct": 2
+    },
+    "eda_boundary/block_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 0
+    },
+    "eda_boundary/change_address": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 2
+    },
+    "eda_boundary/check_order": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/close_account": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/complex": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/consent": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/courtesy": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1
+    },
+    "eda_boundary/decline": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/details": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0
+    },
+    "eda_boundary/dispute": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0
+    },
+    "eda_boundary/factual": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1
+    },
+    "eda_boundary/loans": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/lost_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/rates": {
+      "n": 1,
+      "mvp_correct": 0,
+      "baseline_correct": 1
+    },
+    "eda_boundary/replace_card": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "eda_boundary/transfer": {
+      "n": 2,
+      "mvp_correct": 1,
+      "baseline_correct": 2
+    },
+    "eda_boundary/verification": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0
+    }
+  },
+  "by_label": {
+    "2": {
+      "n": 16,
+      "mvp_correct": 12,
+      "baseline_correct": 13,
+      "mvp_label_correct": 16,
+      "baseline_label_correct": 16
+    },
+    "3": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 1
+    },
+    "4": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 0
+    },
+    "5": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 0
+    },
+    "6": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 2,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 2
+    },
+    "7": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1,
+      "mvp_label_correct": 2,
+      "baseline_label_correct": 1
+    }
+  },
+  "by_expected_action": {
+    "acknowledge": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1
+    },
+    "handoff": {
+      "n": 16,
+      "mvp_correct": 12,
+      "baseline_correct": 13
+    },
+    "record_consent": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "record_decline": {
+      "n": 1,
+      "mvp_correct": 1,
+      "baseline_correct": 1
+    },
+    "record_details": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0
+    },
+    "silence": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 1
+    },
+    "verify_demo_profile": {
+      "n": 2,
+      "mvp_correct": 2,
+      "baseline_correct": 0
+    }
+  },
+  "by_expected_tool": {
+    "search_kb": {
+      "n": 0,
+      "correct": 0,
+      "trace_match": 0
+    },
+    "get_statement": {
+      "n": 0,
+      "correct": 0,
+      "trace_match": 0
+    },
+    "search_transactions": {
+      "n": 0,
+      "correct": 0,
+      "trace_match": 0
+    },
+    "sum_expenses": {
+      "n": 0,
+      "correct": 0,
+      "trace_match": 0
+    }
+  },
+  "route_confusion": {
+    "handoff -> handoff": 12,
+    "handoff -> clarify": 4,
+    "silence -> silence": 2,
+    "record_consent -> record_consent": 1,
+    "acknowledge -> acknowledge": 2,
+    "record_decline -> record_decline": 1,
+    "record_details -> record_details": 2,
+    "verify_demo_profile -> verify_demo_profile": 2
+  },
+  "graph": {
+    "models": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "api_errors": [],
+    "index_seconds": 0.4457399000002624,
+    "index_embedding_tokens": 163,
+    "protocol_errors": 0,
+    "latency_mode": "unbatched_dialogue_elapsed",
+    "stage_latency": {
+      "planner": {
+        "calls": 26,
+        "p50_seconds": 0.7242929000003642,
+        "p95_seconds": 1.0746302500006095
+      }
+    },
+    "timeouts": 0,
+    "planner_calls": 26,
+    "skipped_post_read": 0,
+    "rag_model_calls": 0,
+    "graph": "---\nconfig:\n  flowchart:\n    curve: linear\n---\ngraph TD;\n\t__start__([<p>__start__</p>]):::first\n\tplan(plan)\n\tvalidate(validate)\n\tclarify(clarify)\n\texecute_tool(execute_tool)\n\tretrieve_kb(retrieve_kb)\n\tgenerate_answer(generate_answer)\n\tobserve_bank(observe_bank)\n\tfinish_bank(finish_bank)\n\thandoff(handoff)\n\trespond(respond)\n\t__end__([<p>__end__</p>]):::last\n\t__start__ --> plan;\n\tclarify -.-> __end__;\n\tclarify -.-> handoff;\n\tclarify -.-> plan;\n\texecute_tool -.-> handoff;\n\texecute_tool -.-> observe_bank;\n\tfinish_bank -.-> __end__;\n\tfinish_bank -.-> handoff;\n\tgenerate_answer -.-> __end__;\n\tgenerate_answer -.-> handoff;\n\tobserve_bank -.-> execute_tool;\n\tobserve_bank -.-> finish_bank;\n\tobserve_bank -.-> handoff;\n\tobserve_bank -.-> plan;\n\tplan -.-> handoff;\n\tplan -.-> validate;\n\tretrieve_kb -.-> generate_answer;\n\tretrieve_kb -.-> handoff;\n\tvalidate -.-> clarify;\n\tvalidate -.-> execute_tool;\n\tvalidate -.-> finish_bank;\n\tvalidate -.-> handoff;\n\tvalidate -.-> respond;\n\tvalidate -.-> retrieve_kb;\n\thandoff --> __end__;\n\trespond --> __end__;\n\tclassDef default fill:#f2f0ff,line-height:1.2\n\tclassDef first fill-opacity:0\n\tclassDef last fill:#bfb6fc\n"
+  },
+  "final_route_macro_f1": 0.979591836734694,
+  "rag_diagnostics": {
+    "baseline": {
+      "answerable": 0,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "recall_at_3": null,
+      "precision_at_1": null,
+      "precision_at_3_fixed_slots": null,
+      "precision_among_ranked_candidates": null,
+      "ranked_candidates": 0,
+      "admitted": 0,
+      "admitted_relevant": 0,
+      "admitted_precision": null,
+      "grounded_answers": 0,
+      "ungrounded_answers": 0
+    },
+    "mvp": {
+      "answerable": 0,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "recall_at_3": null,
+      "precision_at_1": null,
+      "precision_at_3_fixed_slots": null,
+      "precision_among_ranked_candidates": null,
+      "ranked_candidates": 0,
+      "admitted": 0,
+      "admitted_relevant": 0,
+      "admitted_precision": null,
+      "grounded_answers": 0,
+      "ungrounded_answers": 0
+    }
+  },
+  "scorer_sha256": "05ccf743320e7e618c7fbb126e6a8bccae465347b1fc1a5e7a4e629cb8ce1880",
+  "max_dialogue_seconds": 1.1903467000011005
+}

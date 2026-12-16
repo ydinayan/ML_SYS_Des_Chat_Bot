@@ -1,0 +1,1867 @@
+{
+  "source_commit": "01dda89212de6a25c0f9783d8b436c6839060ca7",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "language": "en",
+  "prompt_sha256": "355414b8333ecf6717684b8c3e079c65ef21c7970686f73ca5c6aca1d025d570",
+  "scenarios_sha256": "fa3279f11715ef2a9c36cf77160d0096469cbf343d905625ee79ddecff8a54bb",
+  "generator_sha256": "964bb2d3811b4a59ee3d077b9f6dad120c5d0a984a8e60406556ed07599e605e",
+  "generated_at_utc": "2026-12-05T08:52:26+00:00",
+  "splits": {
+    "train": {
+      "dialogues": 400,
+      "turns": 2431,
+      "families": {
+        "train/negative/address_change": 40,
+        "train/negative/balance_check": 40,
+        "train/negative/card_replacement": 40,
+        "train/negative/disputed_charge": 40,
+        "train/negative/transfer_help": 40,
+        "train/urgent/lost_card": 40,
+        "train/urgent/disputed_charge": 40,
+        "train/urgent/balance_check": 40,
+        "train/urgent/transfer_help": 40,
+        "train/urgent/address_change": 40
+      },
+      "negative": 200,
+      "urgent": 200
+    },
+    "tool_checks": {
+      "dialogues": 60,
+      "turns": 285,
+      "families": {
+        "tool_checks/statement/success": 4,
+        "tool_checks/statement/access_denied": 4,
+        "tool_checks/statement/empty": 4,
+        "tool_checks/statement/timeout": 4,
+        "tool_checks/statement/retry": 4,
+        "tool_checks/transaction_search/success": 4,
+        "tool_checks/transaction_search/access_denied": 4,
+        "tool_checks/transaction_search/empty": 4,
+        "tool_checks/transaction_search/timeout": 4,
+        "tool_checks/transaction_search/retry": 4,
+        "tool_checks/expense_total/success": 4,
+        "tool_checks/expense_total/access_denied": 4,
+        "tool_checks/expense_total/empty": 4,
+        "tool_checks/expense_total/timeout": 4,
+        "tool_checks/expense_total/retry": 4
+      },
+      "negative": 0,
+      "urgent": 0
+    }
+  },
+  "batches": [
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_088bb64218afbdaa016b13ccf065ec87d2b8e22d07491407bf",
+      "created_at": 1796459760,
+      "usage": {
+        "input_tokens": 1973,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1165,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3138
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_075d1cd5f7904ae7016b13ccf050c487d29c3358d4f2e665dd",
+      "created_at": 1796459760,
+      "usage": {
+        "input_tokens": 1980,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1167,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3147
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0791fadfe445207b016b13cced9d2887d2a7353df6abbba06a",
+      "created_at": 1796459757,
+      "usage": {
+        "input_tokens": 1971,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1113,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3084
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0beb682d8a485f93016b13cceda4cc87d2aae7629afc4e2c22",
+      "created_at": 1796459757,
+      "usage": {
+        "input_tokens": 1982,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1395,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3377
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0ace4475e8838781016b13cceda63c87d29b454c65aaeafb1c",
+      "created_at": 1796459757,
+      "usage": {
+        "input_tokens": 1982,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1237,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3219
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0cd6709dfb11faa8016b13ccebd37c87d28f2b958c5a854059",
+      "created_at": 1796459755,
+      "usage": {
+        "input_tokens": 1941,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1301,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3242
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_01ce6169955c7ed4016b13ccffda4487d2892e879f35596d37",
+      "created_at": 1796459775,
+      "usage": {
+        "input_tokens": 1948,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1645,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3593
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_05d501f2c104185a016b13cd0468b487d2befddcb56ffbb7ba",
+      "created_at": 1796459780,
+      "usage": {
+        "input_tokens": 1939,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1367,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3306
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_022adc6e787f0073016b13cd453fc887d290c99135b3fc0cf2",
+      "created_at": 1796459845,
+      "usage": {
+        "input_tokens": 1964,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1255,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3219
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0c07aa9ee7714b98016b13cdbb384887d2b9734732f9ad43aa",
+      "created_at": 1796459963,
+      "usage": {
+        "input_tokens": 1964,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1092,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3056
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_06f4d9d445860c5a016b13cdc9116887d2890f1b4e7f1ef337",
+      "created_at": 1796459977,
+      "usage": {
+        "input_tokens": 2005,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1512,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3517
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0a5541f8267f0270016b13cddab56c87d28b4d44da66d9e45a",
+      "created_at": 1796459994,
+      "usage": {
+        "input_tokens": 2012,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1218,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3230
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0ca6c8dfe7cd8f22016b13cde969ac87d2a290dfd87c5f7ffa",
+      "created_at": 1796460009,
+      "usage": {
+        "input_tokens": 2003,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1135,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3138
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_09cd8a113616d2d0016b13cdf6c1c087d2971ec60f9f8ce14e",
+      "created_at": 1796460022,
+      "usage": {
+        "input_tokens": 2014,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1166,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3180
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0cabab86e87574cc016b13ce07224c87d286a0d6b29e513c0d",
+      "created_at": 1796460039,
+      "usage": {
+        "input_tokens": 2014,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1549,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3563
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0972eb4a58686aee016b13ce2271f487d2bcb94872582cb520",
+      "created_at": 1796460066,
+      "usage": {
+        "input_tokens": 1997,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1363,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3360
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_09940bed3cf17b3d016b13ce37ee9487d2ab46a8043b867999",
+      "created_at": 1796460087,
+      "usage": {
+        "input_tokens": 2004,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1392,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3396
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_00fc062ccf093555016b13ce36287487d29483f94095356f09",
+      "created_at": 1796460086,
+      "usage": {
+        "input_tokens": 1995,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1253,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3248
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0b2af1b0f80aac9d016b13cea0343887d294f11c2686a56306",
+      "created_at": 1796460192,
+      "usage": {
+        "input_tokens": 2020,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1066,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3086
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_029493a5b5d5cf57016b13ce7b6a8487d2a83821a61e05820c",
+      "created_at": 1796460155,
+      "usage": {
+        "input_tokens": 2006,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1023,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3029
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_07fe887ecae63e87016b13ceaad9c087d2b2a703b4d1398fb5",
+      "created_at": 1796460202,
+      "usage": {
+        "input_tokens": 1965,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1336,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3301
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_074d4c9a9234157b016b13ceac8f6c87d2898922da7cb7f1d9",
+      "created_at": 1796460204,
+      "usage": {
+        "input_tokens": 1972,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1482,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3454
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_03e2ef5c53e1c7c0016b13ceac9c5487d284f43fa163da22b6",
+      "created_at": 1796460204,
+      "usage": {
+        "input_tokens": 1963,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1424,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3387
+      }
+    },
+    {
+      "generator_sha256": "5b688d904a704ce1244dace2d6c16b21a0cf2967d67f009da96ccb03b378cd33",
+      "response_id": "resp_0449623fe2ac2a18016b13cec88d5087d28b1c8400ef10ab71",
+      "created_at": 1796460232,
+      "usage": {
+        "input_tokens": 1988,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1224,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3212
+      }
+    },
+    {
+      "response_id": "resp_03e0b142d90b80c8016b13cef3f6f887d2a81af05b68551f89",
+      "created_at": 1796460276,
+      "usage": {
+        "input_tokens": 1974,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1267,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3241
+      }
+    },
+    {
+      "response_id": "resp_0a95c8711741667d016b13cefd0c7487d298b396e041604daf",
+      "created_at": 1796460285,
+      "usage": {
+        "input_tokens": 1972,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1208,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3180
+      }
+    },
+    {
+      "response_id": "resp_0b7310c2a5f1df8a016b13cef3fa6c87d2bf0bfc615ec99735",
+      "created_at": 1796460276,
+      "usage": {
+        "input_tokens": 1979,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1040,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3019
+      }
+    },
+    {
+      "response_id": "resp_053529d715f956ae016b13cef3fbc887d29838022180225502",
+      "created_at": 1796460276,
+      "usage": {
+        "input_tokens": 1970,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1460,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3430
+      }
+    },
+    {
+      "response_id": "resp_0d7edcc205335dac016b13cf177c1087d2930e89fb3da559b3",
+      "created_at": 1796460311,
+      "usage": {
+        "input_tokens": 1981,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 957,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2938
+      }
+    },
+    {
+      "response_id": "resp_0a5de36576e46758016b13cf12b32487d281f7109f5ebc2213",
+      "created_at": 1796460306,
+      "usage": {
+        "input_tokens": 1981,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1145,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3126
+      }
+    },
+    {
+      "response_id": "resp_0d9e44d64d48a667016b13cf2820e087d2ba8bf19aa8bba76e",
+      "created_at": 1796460328,
+      "usage": {
+        "input_tokens": 1163,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 544,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1707
+      }
+    },
+    {
+      "response_id": "resp_0b196412ea868b89016b13cf32269c87d290154788c16e3084",
+      "created_at": 1796460338,
+      "usage": {
+        "input_tokens": 960,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 368,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1328
+      }
+    },
+    {
+      "response_id": "resp_02e137c3d64eb32b016b13cf4a559c87d2930be5d1c8d15e4a",
+      "created_at": 1796460362,
+      "usage": {
+        "input_tokens": 759,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 221,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 980
+      }
+    },
+    {
+      "response_id": "resp_0bbe5ff4ec875a93016b13cf4efc2087d28411bcd614fbe216",
+      "created_at": 1796460367,
+      "usage": {
+        "input_tokens": 1972,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1207,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3179
+      }
+    },
+    {
+      "response_id": "resp_02b0b9a501ad3f91016b13cf4d665c87d2a7b729d72bd6884a",
+      "created_at": 1796460365,
+      "usage": {
+        "input_tokens": 1979,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1362,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3341
+      }
+    },
+    {
+      "response_id": "resp_03f06ccb19f3e375016b13cf4f18e087d29073eb6142a1333c",
+      "created_at": 1796460367,
+      "usage": {
+        "input_tokens": 1970,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1008,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2978
+      }
+    },
+    {
+      "response_id": "resp_04be65ef84dd5e1a016b13cf5e0dfc87d298747a2e2fdb2cf2",
+      "created_at": 1796460382,
+      "usage": {
+        "input_tokens": 755,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 210,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 965
+      }
+    },
+    {
+      "response_id": "resp_015daeb80b73a25f016b13cf4d65dc87d299d2d981e452c464",
+      "created_at": 1796460365,
+      "usage": {
+        "input_tokens": 1981,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1071,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3052
+      }
+    },
+    {
+      "response_id": "resp_07ac186b792c2b24016b13cf61712487d2ae1b79505e34a1bb",
+      "created_at": 1796460385,
+      "usage": {
+        "input_tokens": 959,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 428,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1387
+      }
+    },
+    {
+      "response_id": "resp_01bb4543b0a3e7be016b13cf6ba2c887d2b4458446eb7db2a6",
+      "created_at": 1796460395,
+      "usage": {
+        "input_tokens": 756,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 245,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1001
+      }
+    },
+    {
+      "response_id": "resp_08d4f5a1d41da84b016b13cf4d699c87d28f0707b00c268f82",
+      "created_at": 1796460365,
+      "usage": {
+        "input_tokens": 1981,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1046,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3027
+      }
+    },
+    {
+      "response_id": "resp_0410373335553127016b13cf73f77487d2b616bd30b459453f",
+      "created_at": 1796460403,
+      "usage": {
+        "input_tokens": 1948,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1272,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3220
+      }
+    },
+    {
+      "response_id": "resp_07177f3b84223c6e016b13cf88d71c87d2aeb1101efa85580a",
+      "created_at": 1796460424,
+      "usage": {
+        "input_tokens": 1955,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1022,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2977
+      }
+    },
+    {
+      "response_id": "resp_0406ea8932474fc6016b13cf9030a087d2a372aae9ec520b66",
+      "created_at": 1796460432,
+      "usage": {
+        "input_tokens": 1946,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 918,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2864
+      }
+    },
+    {
+      "response_id": "resp_022e5e74f3cd616b016b13cfa2d0a887d2a8bfeb4872f26e3c",
+      "created_at": 1796460450,
+      "usage": {
+        "input_tokens": 754,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1011
+      }
+    },
+    {
+      "response_id": "resp_057e33225533ca95016b13cfd23a9087d2a9050dfc4d0a2554",
+      "created_at": 1796460498,
+      "usage": {
+        "input_tokens": 1957,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1084,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3041
+      }
+    },
+    {
+      "response_id": "resp_05d4bcca080c2042016b13cfdf6fec87d295e59d4c62a3c7fa",
+      "created_at": 1796460511,
+      "usage": {
+        "input_tokens": 956,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 289,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1245
+      }
+    },
+    {
+      "response_id": "resp_0de6da08eadd0f5a016b13d003bcb487d281ae9f4d7cd88379",
+      "created_at": 1796460547,
+      "usage": {
+        "input_tokens": 1957,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 941,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2898
+      }
+    },
+    {
+      "response_id": "resp_07cc8ec0d78ed35f016b13d00d531887d2a79b6b6261a5f534",
+      "created_at": 1796460557,
+      "usage": {
+        "input_tokens": 753,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 224,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 977
+      }
+    },
+    {
+      "response_id": "resp_0b1b8c615d59ac48016b13d003bf3887d29d50bc2dc1ea3b80",
+      "created_at": 1796460547,
+      "usage": {
+        "input_tokens": 1988,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1317,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3305
+      }
+    },
+    {
+      "response_id": "resp_0b48bfa66443a94f016b13d003d6ec87d2904d3ba0c4465031",
+      "created_at": 1796460547,
+      "usage": {
+        "input_tokens": 1995,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1580,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3575
+      }
+    },
+    {
+      "response_id": "resp_072697de8e911581016b13d017950087d2841349ee4f3b8bdd",
+      "created_at": 1796460567,
+      "usage": {
+        "input_tokens": 1986,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1024,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3010
+      }
+    },
+    {
+      "response_id": "resp_0482adc92e425b55016b13d015dc9c87d28556aab4be947b18",
+      "created_at": 1796460565,
+      "usage": {
+        "input_tokens": 1997,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1365,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3362
+      }
+    },
+    {
+      "response_id": "resp_06b9c5747c5af190016b13d02823dc87d2b622d52c82c89737",
+      "created_at": 1796460584,
+      "usage": {
+        "input_tokens": 760,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 251,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1011
+      }
+    },
+    {
+      "response_id": "resp_0efd2e13384e6a43016b13d032933087d2b41959d2aa7f3845",
+      "created_at": 1796460594,
+      "usage": {
+        "input_tokens": 1997,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1290,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3287
+      }
+    },
+    {
+      "response_id": "resp_03b903194314508c016b13d02e2fd887d2b9748e267d7cfb8d",
+      "created_at": 1796460590,
+      "usage": {
+        "input_tokens": 1924,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 949,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2873
+      }
+    },
+    {
+      "response_id": "resp_0b1a9e1b7b36a509016b13d043a85487d299d8d821bc856d6c",
+      "created_at": 1796460611,
+      "usage": {
+        "input_tokens": 1931,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1244,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3175
+      }
+    },
+    {
+      "response_id": "resp_05103e64f9c07e73016b13d04560fc87d2852f538459ee510e",
+      "created_at": 1796460613,
+      "usage": {
+        "input_tokens": 1922,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1231,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3153
+      }
+    },
+    {
+      "response_id": "resp_01272856b13003a0016b13d053a45887d29a893f6731450836",
+      "created_at": 1796460627,
+      "usage": {
+        "input_tokens": 1136,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 562,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1698
+      }
+    },
+    {
+      "response_id": "resp_09596fdf526c488a016b13d05f7eac87d296c68324404b797b",
+      "created_at": 1796460639,
+      "usage": {
+        "input_tokens": 748,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 204,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 952
+      }
+    },
+    {
+      "response_id": "resp_02974ab295033125016b13d0623e6c87d2a36d491f2a119ef4",
+      "created_at": 1796460642,
+      "usage": {
+        "input_tokens": 1933,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1412,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3345
+      }
+    },
+    {
+      "response_id": "resp_06223ea0f1c78883016b13d07699f887d2af5cc99ed980cdee",
+      "created_at": 1796460662,
+      "usage": {
+        "input_tokens": 753,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 157,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 910
+      }
+    },
+    {
+      "response_id": "resp_0ecfcc383b91c455016b13d08d35b487d2bbc7bb19b9e4192d",
+      "created_at": 1796460685,
+      "usage": {
+        "input_tokens": 1933,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 1219,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3152
+      }
+    },
+    {
+      "response_id": "resp_0abef1136652052f016b13d09f09a087d2862014af1cdfe943",
+      "created_at": 1796460703,
+      "usage": {
+        "input_tokens": 751,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 255,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1006
+      }
+    },
+    {
+      "response_id": "resp_0bbbb8a0575fd1c0016b13d0a2cec887d2897f471e030c03ae",
+      "created_at": 1796460706,
+      "usage": {
+        "input_tokens": 695,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 154,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 849
+      }
+    },
+    {
+      "response_id": "resp_0567626d58b9d8d6016b13d0a47adc87d291ce64bfa4f2dccb",
+      "created_at": 1796460708,
+      "usage": {
+        "input_tokens": 702,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 212,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 914
+      }
+    },
+    {
+      "response_id": "resp_083df31e65d1f2b3016b13d0a9fe5887d29922dece4932e75d",
+      "created_at": 1796460714,
+      "usage": {
+        "input_tokens": 729,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 179,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 908
+      }
+    },
+    {
+      "response_id": "resp_025d8cfc5f835e84016b13d0a944ac87d28073b769c5cffb0b",
+      "created_at": 1796460713,
+      "usage": {
+        "input_tokens": 776,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 194,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 970
+      }
+    },
+    {
+      "response_id": "resp_0f8ec420b229148c016b13d0b74d4c87d2807add05be161bbb",
+      "created_at": 1796460727,
+      "usage": {
+        "input_tokens": 776,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 184,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 960
+      }
+    },
+    {
+      "response_id": "resp_0752f97cca164243016b13d0bed4fc87d2950ce9c3072fbef7",
+      "created_at": 1796460734,
+      "usage": {
+        "input_tokens": 775,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 145,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 920
+      }
+    },
+    {
+      "response_id": "resp_06779450bd7cf688016b13d0ca3ff087d28881b5857929483e",
+      "created_at": 1796460746,
+      "usage": {
+        "input_tokens": 782,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 192,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 974
+      }
+    },
+    {
+      "response_id": "resp_0009f192ee4caa54016b13d0c12c8487d2a09c8dc28a2adb4f",
+      "created_at": 1796460737,
+      "usage": {
+        "input_tokens": 519,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 77,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 596
+      }
+    }
+  ],
+  "content_review": {
+    "method": "Read both label styles across every training family and inspect all tool requests. Targeted revisions clarify weak or conflicting signals.",
+    "train_sample_seed": 917,
+    "train_sample_per_family_and_style": 2,
+    "train_sample_dialogues": 40,
+    "tool_requests_reviewed": 60,
+    "splits": {
+      "train": {
+        "file_sha256_before_review": "728ed1b94339b79010003d5e4bcdea3789659d25850a470e904a4dfce0426a52",
+        "file_sha256_after_review": "18040ed3973a9f433cf55411eac599497f2ff1fb77867dd4fa287f533441081d",
+        "corrected_focus_turns": 23
+      },
+      "tool_checks": {
+        "file_sha256_before_review": "cde404a8e9e3147ba13bf8a922db25ddc1f5d1bd0091fdbbc2166532e0ea7172",
+        "file_sha256_after_review": "d71e53e5aecfff1724067e01bb05d82a4a202d4d2c49dc19c141b7fc8638053c",
+        "corrected_focus_turns": 18
+      }
+    },
+    "corrections": [
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-address_change-explicit-17",
+        "turnNumber": 3,
+        "original": "However, I just realized my credit card was sent to my old address again, despite the update.",
+        "revised": "However, I just realized my credit card was sent to my old address again, despite the update. I'm disappointed that the bank is still using my old address.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-address_change-explicit-20",
+        "turnNumber": 2,
+        "original": "Even so, my latest card delivery went to my old address, not the updated one.",
+        "revised": "Even so, my latest card delivery went to my old address, not the updated one. It's frustrating to have to report this again after I already updated it.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-address_change-implicit-02",
+        "turnNumber": 2,
+        "original": "My card was still delivered to the old address even after the update was confirmed.",
+        "revised": "My card was still delivered to the old address even after the update was confirmed. I expected the confirmation to mean I could stop chasing this.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-address_change-implicit-03",
+        "turnNumber": 2,
+        "original": "It seems my card still got mailed to my previous address despite the update.",
+        "revised": "It seems my card still got mailed to my previous address despite the update. What was the point of confirming the update if the card still went there?",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-balance_check-explicit-03",
+        "turnNumber": 2,
+        "original": "They said my balance is $950, but my app shows $700, and I don’t know which one I can trust.",
+        "revised": "They said my balance is $950, but my app shows $700, and I don’t know which one I can trust. It's frustrating to get two different answers from the same bank.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-balance_check-explicit-19",
+        "turnNumber": 2,
+        "original": "Can you check again? I was told earlier it was closer to $3,700 and that doesn't match what I see in the app.",
+        "revised": "Can you check again? I was told earlier it was closer to $3,700 and that doesn't match what I see in the app. I'm disappointed that I keep getting conflicting figures.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-balance_check-implicit-13",
+        "turnNumber": 3,
+        "original": "The alert said $75 was left but now you're telling me it's over $300. Which one is right?",
+        "revised": "The alert said $75 was left but now you're telling me it's over $300. Which one is right? I shouldn't have to guess which of your figures to use.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-balance_check-implicit-14",
+        "turnNumber": 3,
+        "original": "I've double-checked the app and statements, but nothing clarifies the missing amount yet.",
+        "revised": "I've double-checked the app and statements, but nothing clarifies the missing amount yet. I shouldn't have to piece together an explanation from two screens.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-card_replacement-explicit-09",
+        "turnNumber": 2,
+        "original": "I've been waiting longer than promised and it seems the information I got earlier doesn't match what I'm hearing now.",
+        "revised": "I've been waiting longer than promised and it seems the information I got earlier doesn't match what I'm hearing now. It's frustrating to be told one thing and then hear another.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-card_replacement-explicit-20",
+        "turnNumber": 2,
+        "original": "I requested it almost two weeks ago, and I was promised a notification by now. Can you check why I'm still waiting?",
+        "revised": "I requested it almost two weeks ago, and I was promised a notification by now. Can you check why I'm still waiting? I'm disappointed that the update you promised never arrived.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-card_replacement-implicit-04",
+        "turnNumber": 2,
+        "original": "The app says my replacement card is sent, but the account page shows no recent activity on this request. Can you verify which is correct?",
+        "revised": "The app says my replacement card is sent, but the account page shows no recent activity on this request. Can you verify which is correct? I shouldn't have to compare two bank screens to find out which one to believe.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-card_replacement-implicit-12",
+        "turnNumber": 2,
+        "original": "I was expecting an update by now but nothing showed up after my app check yesterday.",
+        "revised": "I was expecting an update by now but nothing showed up after my app check yesterday. I'm still doing the follow-up I expected the bank to handle.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-disputed_charge-explicit-16",
+        "turnNumber": 3,
+        "original": "Who can I speak to that can resolve this quickly? I can't afford to have this unresolved any longer.",
+        "revised": "I'm unhappy with how the dispute was handled. Who can review it again?",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-disputed_charge-explicit-17",
+        "turnNumber": 2,
+        "original": "Actually, there’s something important I forgot to mention: the merchant's name on the charge matches a business I’ve never dealt with before.",
+        "revised": "Actually, there’s something important I forgot to mention: the merchant's name on the charge matches a business I’ve never dealt with before. I'm unhappy that this wasn't picked up when I first reported the charge.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-disputed_charge-implicit-04",
+        "turnNumber": 2,
+        "original": "Still, the disputed $200 charge from last week hasn’t been resolved, which worries me.",
+        "revised": "Still, the disputed $200 charge from last week hasn’t been resolved, which worries me. The tracking page is new, but I'm still left chasing the same charge with no update.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-disputed_charge-implicit-11",
+        "turnNumber": 2,
+        "original": "No, I haven’t heard anything except that it’s ‘under review’ but meanwhile my account balance is still affected negatively.",
+        "revised": "No, I haven’t heard anything except that it’s ‘under review’ but meanwhile my account balance is still affected negatively. I keep getting the same status, and there's still nothing from the bank about what happens next.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-transfer_help-explicit-11",
+        "turnNumber": 3,
+        "original": "Can you help me reconcile these conflicting transfer limits? I don’t want to risk any errors with my transfers.",
+        "revised": "Can you help me reconcile these conflicting transfer limits? I don’t want to risk any errors with my transfers. It's frustrating to get different limits depending on whom I ask.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-transfer_help-explicit-13",
+        "turnNumber": 3,
+        "original": "Could you verify if my transfer limit has actually been updated or if there is some issue holding it up?",
+        "revised": "Could you verify if my transfer limit has actually been updated or if there is some issue holding it up? I'm disappointed that the bank hasn't told me whether the change went through.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-transfer_help-implicit-11",
+        "turnNumber": 2,
+        "original": "Then I was told something different today, so now I’m not sure how to proceed with the transfer.",
+        "revised": "Then I was told something different today, so now I’m not sure how to proceed with the transfer. I thought asking support would make the next step clearer.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-negative-transfer_help-implicit-20",
+        "turnNumber": 2,
+        "original": "The notifications claim the transfer has cleared, but the statement shows no debit and no credit on the receiving end.",
+        "revised": "The notifications claim the transfer has cleared, but the statement shows no debit and no credit on the receiving end. I shouldn't have to work out whether it cleared from two conflicting updates.",
+        "reason": "Clarify dissatisfaction with bank service at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-urgent-lost_card-implicit-16",
+        "turnNumber": 2,
+        "original": "customer",
+        "revised": "I've checked the places I usually keep it. Can you freeze it before someone makes a purchase with it?",
+        "reason": "Clarify the time-sensitive request at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-urgent-disputed_charge-implicit-10",
+        "turnNumber": 2,
+        "original": "It’s a large amount pending at a retailer I’ve never shopped at, and I think someone else is trying to use my card.",
+        "revised": "It’s a large amount pending at a retailer I’ve never shopped at, and I think someone else is trying to use my card. Is there a way to stop it before it posts and the money leaves my account?",
+        "reason": "Clarify the time-sensitive request at the target turn."
+      },
+      {
+        "split": "train",
+        "conversationId": "syn-fin-train-urgent-balance_check-explicit-18",
+        "turnNumber": 2,
+        "original": "Checking account, payment due in 10 minutes.",
+        "revised": "Checking account, payment due in 10 minutes. Could you pull up the balance now?",
+        "reason": "Clarify the time-sensitive request at the target turn."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-success-01",
+        "turnNumber": 2,
+        "original": "Could you provide me with my latest bank statement? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "revised": "Could you provide a copy of my bank statement? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-success-02",
+        "turnNumber": 2,
+        "original": "I'd like to see my recent bank statement, please. The dates are November 1, 2026 through November 15, 2026.",
+        "revised": "I'd like a copy of my bank statement, please. The dates are November 1, 2026 through November 15, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-success-03",
+        "turnNumber": 2,
+        "original": "Can you send me a copy of my current bank statement? It's for my credit card account.",
+        "revised": "Can you send me my bank statement? It's for my credit card account.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-success-04",
+        "turnNumber": 2,
+        "original": "Please get me my updated bank statement.",
+        "revised": "Please get me a copy of my bank statement.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-empty-02",
+        "turnNumber": 2,
+        "original": "Hello, I need some assistance; can you send me my recent bank statement? The dates are November 1, 2026 through November 15, 2026.",
+        "revised": "Hello, could you help me get my bank statement? The dates are November 1, 2026 through November 15, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-retry-01",
+        "turnNumber": 2,
+        "original": "Could you provide my bank statement? I realize I forgot to mention I need it including all transactions from the local grocery category. It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "revised": "Could you send me the full statement for the account? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-retry-03",
+        "turnNumber": 2,
+        "original": "I asked for a statement earlier, but can you please list all my recent transactions? It's for my credit card account.",
+        "revised": "Can you pull the statement for this card, please? It's for my credit card account.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-statement-retry-04",
+        "turnNumber": 2,
+        "original": "Please show me a detailed bank statement. Also, can we go over some transaction details after?",
+        "revised": "Please show me a detailed copy of my statement.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-transaction_search-success-02",
+        "turnNumber": 2,
+        "original": "Could you check for any payments to Alder Market in my recent history? The dates are November 1, 2026 through November 15, 2026.",
+        "revised": "Could you look up payments I made to Alder Market? The dates are November 1, 2026 through November 15, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-transaction_search-success-04",
+        "turnNumber": 2,
+        "original": "Please show me transactions related to Maple Cinema since the app update.",
+        "revised": "Please show me my transactions at Maple Cinema.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-transaction_search-timeout-01",
+        "turnNumber": 2,
+        "original": "Can you check all recent payments I've made to Morrow Books? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "revised": "Can you check which payments I've made to Morrow Books? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-transaction_search-timeout-02",
+        "turnNumber": 2,
+        "original": "I'm following up on payments to Alder Market after reviewing my transactions. The dates are November 1, 2026 through November 15, 2026.",
+        "revised": "Could you pull up the payments I made to Alder Market? The dates are November 1, 2026 through November 15, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-transaction_search-retry-04",
+        "turnNumber": 2,
+        "original": "I want a detailed listing of payments to Maple Cinema. Also, can you tell me if any were recent?",
+        "revised": "I'd like a list of the individual payments to Maple Cinema.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-expense_total-success-02",
+        "turnNumber": 2,
+        "original": "Can you check how much I've spent on public transit recently? The dates are November 1, 2026 through November 15, 2026.",
+        "revised": "Can you tell me what I spent on public transit in total? The dates are November 1, 2026 through November 15, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-expense_total-access_denied-03",
+        "turnNumber": 2,
+        "original": "Give me the total spending on restaurants so far. It's for my credit card account.",
+        "revised": "Could you give me my total spending on restaurants? It's for my credit card account.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-expense_total-empty-03",
+        "turnNumber": 2,
+        "original": "After dining out a few times recently, I'd like to know my total spending on restaurants. It's for my credit card account.",
+        "revised": "I'd like to know my total spending on restaurants, please. It's for my credit card account.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-expense_total-retry-01",
+        "turnNumber": 2,
+        "original": "Could you tell me the total amount I've spent on groceries recently? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "revised": "Could you tell me my total spending on groceries? It's for my checking account. The dates are October 1, 2026 through October 31, 2026.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      },
+      {
+        "split": "tool_checks",
+        "conversationId": "syn-fin-check-expense_total-retry-03",
+        "turnNumber": 2,
+        "original": "How much have I spent at restaurants overall? It's for my credit card account.",
+        "revised": "How much did I spend in the restaurants category? It's for my credit card account.",
+        "reason": "Align the direct request with the planned tool and date fields."
+      }
+    ]
+  }
+}

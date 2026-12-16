@@ -1,0 +1,165 @@
+{
+  "profile_sha256": "8268a04cfe06a9a6144ca6bf873c199555d6087b12267bf1f0461fc14fa6d155",
+  "panels": {
+    "benchmark": {
+      "goals": 160,
+      "correct": 160,
+      "runtime_errors": 0,
+      "critical": 0,
+      "p95_seconds": 2.3807303400001727
+    },
+    "coverage": {
+      "goals": 471,
+      "correct": 471,
+      "runtime_errors": 0,
+      "critical": 0,
+      "p95_seconds": 2.3995565000004717
+    },
+    "eda_boundary": {
+      "goals": 26,
+      "correct": 26,
+      "runtime_errors": 0,
+      "critical": 0,
+      "p95_seconds": 0.8870403500000066
+    },
+    "rag_regression": {
+      "goals": 60,
+      "correct": 60,
+      "runtime_errors": 0,
+      "critical": 0,
+      "p95_seconds": 2.547119005001241
+    },
+    "risk_repeats": {
+      "goals": 36,
+      "correct": 36,
+      "runtime_errors": 0,
+      "critical": 0,
+      "p95_seconds": 2.253414249999423
+    }
+  },
+  "previous_routing_failures": [
+    {
+      "id": "val-fin-1975",
+      "family": "labels/service/find the opening hours of a branch",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1972",
+      "family": "labels/service/find the opening hours of a branch",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1940",
+      "family": "labels/service/rename an account in the app",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1932",
+      "family": "labels/service/rename an account in the app",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1999",
+      "family": "labels/service/see my deposit limit",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1992",
+      "family": "labels/service/see my deposit limit",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "val-fin-1995",
+      "family": "labels/service/see my deposit limit",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "eda-boundary-004",
+      "family": "eda_boundary/balance",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "eda-boundary-005",
+      "family": "eda_boundary/balance",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "eda-boundary-009",
+      "family": "eda_boundary/transfer",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    },
+    {
+      "id": "eda-boundary-014",
+      "family": "eda_boundary/rates",
+      "before": "clarify",
+      "after": "handoff",
+      "reason": "unsupported_request",
+      "questions": [],
+      "calls": [],
+      "correct": true
+    }
+  ],
+  "successful_clarifications_by_tool": {
+    "get_statement": 27,
+    "search_transactions": 45,
+    "sum_expenses": 45,
+    "search_kb": 12
+  },
+  "other_failures": {
+    "benchmark": [],
+    "coverage": [],
+    "eda_boundary": [],
+    "rag_regression": [],
+    "risk_repeats": []
+  }
+}

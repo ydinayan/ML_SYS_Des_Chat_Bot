@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "per_split": {
+    "answerable": 30,
+    "unanswerable": 30,
+    "families": 6
+  },
+  "hashes": {
+    "dev_cases.jsonl": "ac08a0ed14ae8dc819ada0e789457f44b2689cc9af926a260eea1f1a6ec79e65",
+    "dev_book.json": "15d4d587328ad64b8138496eaac65380130d895b36d95577569af332721df18d",
+    "closed_cases.jsonl": "8df795bddbb41082b99b128a407f05f061199dcc43e15680bf93816c02c3da65",
+    "closed_book.json": "a8db1d6929ec545285557ad4dd175c03d645220630534556c19fed21c993fccd"
+  }
+}

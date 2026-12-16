@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "seed": 260605,
+  "families_reserved_before_rendering": [
+    "rag/cutover_at_day_boundary",
+    "rag/continuation_across_sessions",
+    "rag/unsupported_property_of_known_product",
+    "rag/source_in_time_to_act",
+    "rag/courtesy_plus_policy_request",
+    "bank/get_statement/archive_packet",
+    "bank/get_statement/period_from_customer",
+    "bank/get_statement/failed_statement_read",
+    "bank/search_transactions/merchant_from_customer",
+    "bank/search_transactions/similar_entries_in_other_accounts",
+    "bank/search_transactions/two_independent_reads",
+    "bank/sum_expenses/credits_and_rebates",
+    "bank/sum_expenses/category_from_customer",
+    "bank/sum_expenses/failure_then_recovery",
+    "routing/chronic_service_failure",
+    "routing/negative_with_immediate_consequence",
+    "routing/urgent_unsupported_work",
+    "routing/support_failed_to_keep_promise",
+    "routing/account_boundary",
+    "routing/short_turn_after_offer_or_fact"
+  ],
+  "goals": 160,
+  "per_area": {
+    "rag": 40,
+    "bank": 72,
+    "routing": 48
+  },
+  "negative": 32,
+  "urgent": 32,
+  "files_sha256": {
+    "cases.jsonl": "e3c67c6317276d6203db4e913f1fce38f963a43d754ce20388a21006e7136b35",
+    "audit_selection.jsonl": "15a9365c4e1566bea1c7977f00cfd1ddab49828d747bc7be0b5871508ed9cb33",
+    "knowledge_base.json": "eba09a4757d16567ec8ef358366485613f6d5567f65fb792d375b8cc3b81130b"
+  },
+  "inputs_sha256": {
+    "data/synthetic_finance/validation/knowledge_base.json": "f5842fa5f1eddc5a049b2a7dcb890c7fc1269effa64fd61e7f4fb95fec955fee",
+    "data/synthetic_finance/validation/language.json": "95019c68813732a85c119339d7090349347a28d591f401f3114c8abb89a21c11",
+    "notebooks/multidogo_finance_llm_labels.json": "29faeae737ea3278a9a2f2faefcd7de16d550ec0820bf389d3fee2dc6c3ba78b"
+  }
+}

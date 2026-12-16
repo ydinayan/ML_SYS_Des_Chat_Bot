@@ -1,0 +1,122 @@
+[
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "chunk_id": "context-1-current",
+    "question": "virtual purchase reversal",
+    "answer": "A virtual purchase reversal becomes visible after two business days.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "chunk_id": "context-1-history",
+    "question": "virtual purchase reversal",
+    "answer": "A virtual purchase reversal becomes visible after four business days.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "chunk_id": "context-2-current",
+    "question": "second signature appointment",
+    "answer": "A second signature appointment can be moved twice.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "chunk_id": "context-2-history",
+    "question": "second signature appointment",
+    "answer": "A second signature appointment can be moved once.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "chunk_id": "context-3-current",
+    "question": "cashback correction receipt",
+    "answer": "The cashback correction receipt stays available for forty days.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "chunk_id": "context-3-history",
+    "question": "cashback correction receipt",
+    "answer": "The cashback correction receipt stays available for twenty days.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  },
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "chunk_id": "context-4-current",
+    "question": "temporary wallet unlinking",
+    "answer": "Temporary wallet unlinking takes effect at the next sign-in.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "virtual_card",
+    "product": "everyday debit card",
+    "chunk_id": "context-4-history",
+    "question": "temporary wallet unlinking",
+    "answer": "Temporary wallet unlinking takes effect at midnight.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "chunk_id": "context-5-current",
+    "question": "joint mailbox label",
+    "answer": "A joint mailbox label may contain a maximum of eighteen characters.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "joint_documents",
+    "product": "joint account",
+    "chunk_id": "context-5-history",
+    "question": "joint mailbox label",
+    "answer": "A joint mailbox label may contain a maximum of twelve characters.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "chunk_id": "context-6-current",
+    "question": "rewards appeal record",
+    "answer": "A rewards appeal record can be exported as a PDF.",
+    "version": "current",
+    "effective_from": "2026-04-01",
+    "effective_until": null
+  },
+  {
+    "topic": "cashback",
+    "product": "cashback debit card",
+    "chunk_id": "context-6-history",
+    "question": "rewards appeal record",
+    "answer": "A rewards appeal record can be exported as a CSV.",
+    "version": "history",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31"
+  }
+]

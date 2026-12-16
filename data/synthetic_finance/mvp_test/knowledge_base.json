@@ -1,0 +1,122 @@
+[
+  {
+    "answer": "Open Cards, then choose Digital card details.",
+    "chunk_id": "kb-virtual-card-v1",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31",
+    "product": "everyday debit card",
+    "question": "where to view the virtual card in the app",
+    "topic": "virtual_card",
+    "version": "v1"
+  },
+  {
+    "answer": "Open Wallet, choose your debit card, and select Virtual card.",
+    "chunk_id": "kb-virtual-card-v2",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "product": "everyday debit card",
+    "question": "where to view the virtual card in the app",
+    "topic": "virtual_card",
+    "version": "v2"
+  },
+  {
+    "answer": "Round-ups are transferred each Friday.",
+    "chunk_id": "kb-roundups-v1",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31",
+    "product": "round-up savings",
+    "question": "when round-up savings are transferred",
+    "topic": "roundups",
+    "version": "v1"
+  },
+  {
+    "answer": "Round-ups are transferred the morning after an eligible purchase settles.",
+    "chunk_id": "kb-roundups-v2",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "product": "round-up savings",
+    "question": "when round-up savings are transferred",
+    "topic": "roundups",
+    "version": "v2"
+  },
+  {
+    "answer": "Select Documents and choose Account confirmation.",
+    "chunk_id": "kb-joint-letter-v1",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31",
+    "product": "joint account",
+    "question": "where joint account holders can download a confirmation letter",
+    "topic": "joint_documents",
+    "version": "v1"
+  },
+  {
+    "answer": "Open the joint account's Details screen, then select Letters and confirmations.",
+    "chunk_id": "kb-joint-letter-v2",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "product": "joint account",
+    "question": "where joint account holders can download a confirmation letter",
+    "topic": "joint_documents",
+    "version": "v2"
+  },
+  {
+    "answer": "Earned cashback is credited on the first business day of the next month.",
+    "chunk_id": "kb-cashback-v1",
+    "effective_from": "2025-01-01",
+    "effective_until": "2026-03-31",
+    "product": "cashback debit card",
+    "question": "when earned cashback is credited",
+    "topic": "cashback",
+    "version": "v1"
+  },
+  {
+    "answer": "Earned cashback is credited within five business days after the calendar month ends.",
+    "chunk_id": "kb-cashback-v2",
+    "effective_from": "2026-04-01",
+    "effective_until": null,
+    "product": "cashback debit card",
+    "question": "when earned cashback is credited",
+    "topic": "cashback",
+    "version": "v2"
+  },
+  {
+    "answer": "Open Card delivery to view the physical card shipment.",
+    "chunk_id": "kb-virtual-card-v2-reference",
+    "effective_from": "2025-01-01",
+    "effective_until": null,
+    "product": "everyday debit card",
+    "question": "where to see the physical card delivery date",
+    "topic": "virtual_card_reference",
+    "version": "v2"
+  },
+  {
+    "answer": "Choose Savings preferences to pause future round-up contributions.",
+    "chunk_id": "kb-roundups-v2-reference",
+    "effective_from": "2025-01-01",
+    "effective_until": null,
+    "product": "round-up savings",
+    "question": "where to pause round-up savings",
+    "topic": "roundups_reference",
+    "version": "v2"
+  },
+  {
+    "answer": "Choose Notifications to see recent joint account messages.",
+    "chunk_id": "kb-joint-letter-v2-reference",
+    "effective_from": "2025-01-01",
+    "effective_until": null,
+    "product": "joint account",
+    "question": "where to see joint account notifications",
+    "topic": "joint_documents_reference",
+    "version": "v2"
+  },
+  {
+    "answer": "Open Rewards activity to see separate pending and paid cashback totals.",
+    "chunk_id": "kb-cashback-v2-reference",
+    "effective_from": "2025-01-01",
+    "effective_until": null,
+    "product": "cashback debit card",
+    "question": "where to see pending cashback",
+    "topic": "cashback_reference",
+    "version": "v2"
+  }
+]

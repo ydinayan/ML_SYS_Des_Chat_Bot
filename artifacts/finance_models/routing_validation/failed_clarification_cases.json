@@ -1,0 +1,89 @@
+{
+  "profile": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedding_model": "text-embedding-3-small",
+    "settings": {
+      "variant": "reference",
+      "rag_option": {
+        "mode": "selector"
+      },
+      "fast_bank": true,
+      "contextual_rag": true,
+      "urgency_guide": true
+    },
+    "prompt_sha256": "14b541c7b667ba335a6d115a0238229a8bb530a017221fdff85f9427e6bb5c58",
+    "provenance": {
+      "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+      "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+      "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+      "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+      "graph_policy": "918cb5de2b3a8416b48d02b1e1432a61cf060ecabf3d0c260444d8404c88bc71",
+      "runtime_policy": "8537ca2989b59d2e39e65fb53380f31c5aff849ad58287dea278e1f846814bfe"
+    },
+    "sha256": "8268a04cfe06a9a6144ca6bf873c199555d6087b12267bf1f0461fc14fa6d155"
+  },
+  "cases": [
+    {
+      "id": "statement-missing-account",
+      "initial": {
+        "label": 5,
+        "negative": false,
+        "urgent": false,
+        "route": "clarify",
+        "arguments": {
+          "start_date": "2026-06-01",
+          "end_date": "2026-06-04"
+        },
+        "ask": [
+          "account"
+        ],
+        "topic": "get_statement",
+        "goal_scope": "single",
+        "handoff_reason": null
+      },
+      "final": {
+        "action": "handoff",
+        "text": "I'll refer this to a support specialist.",
+        "citations": [],
+        "reason": "clarification_failed"
+      },
+      "trace": [
+        "plan",
+        "validate",
+        "clarify",
+        "handoff"
+      ],
+      "calls": []
+    },
+    {
+      "id": "policy-missing-product",
+      "initial": {
+        "label": 2,
+        "negative": false,
+        "urgent": false,
+        "route": "clarify",
+        "arguments": {},
+        "ask": [
+          "product"
+        ],
+        "topic": "virtual_card",
+        "goal_scope": "single",
+        "handoff_reason": null
+      },
+      "final": {
+        "action": "handoff",
+        "text": "I'll refer this to a support specialist.",
+        "citations": [],
+        "reason": "clarification_failed"
+      },
+      "trace": [
+        "plan",
+        "validate",
+        "clarify",
+        "handoff"
+      ],
+      "calls": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "bank_requests": {
+    "get_statement": ["Could you get me a statement", "I'd like a copy of the statement", "Can you pull the statement", "I need the account statement", "Please provide the statement"],
+    "search_transactions": ["Can you find the payments to {merchant}", "I'd like to see transactions with {merchant}", "Could you look up the charges from {merchant}", "Please list the payments I made to {merchant}", "Can you check my transaction history for {merchant}"],
+    "sum_expenses": ["How much did I spend on {category}", "Please total my spending on {category}", "Could you add up my {category} expenses", "I'd like the total amount spent on {category}", "Can you work out what I spent on {category}"]
+  },
+  "bank_contexts": [
+    "I'm reconciling expenses for an apartment association.", "I'm preparing records for a grant report.", "I'm checking the figures for a reimbursement form.", "I'm sorting the documents for a savings review.", "I'm matching the entries in a joint budget.", "I'm preparing records for an insurance form.", "I'm wrapping up our club's accounts.", "I'm reconciling the expenses for a volunteer event.", "I'm putting together the paperwork for a house move.", "I'm comparing the records for a household budget.", "I'm collecting the supporting records for a refund request.", "I'm checking the costs for a community class.", "I'm filing the paperwork for a subscription review.", "I'm reviewing the records for a home renovation.", "I'm checking the expenses for a book group.", "I'm compiling the records for a childcare claim.", "I'm checking the documents before a tax appointment.", "I'm sorting receipts from a family trip.", "I'm preparing a report for a sports league.", "I'm going over the expenses for a neighborhood project."
+  ],
+  "accounts": ["household checking", "travel savings", "joint checking", "project savings"],
+  "merchants": ["Brindle Stationery", "Elmbridge Transit", "Aster Repair", "Larkwell Market", "Tansy Books", "Ferryline Cafe", "Walnut Workshop", "Hawthorn Cycles", "Clearbank Cinema", "Wren's Nursery", "Juniper Cultural Hall", "Red Kite Laundry", "Celandine Hardware", "Blue Arc Travel", "Sparrow Kitchens", "Pixel Parcel", "Ochre Grocer", "Marshline Parking", "Cedar Loom", "Poppy Hardware"],
+  "categories": ["car maintenance", "insurance", "home supplies", "childcare", "pet care", "subscriptions", "rail travel", "utilities", "education", "parking", "laundry", "clothing", "sporting goods", "home repairs", "medical supplies", "stationery", "furniture", "delivery fees", "garden supplies", "books"],
+  "label_topics": {
+    "negative": ["a missing savings bonus", "a duplicate paper check order", "a branch appointment", "an incorrect fee notice", "a closed support ticket"],
+    "urgent": ["a deposit receipt", "a copy of an account letter", "a wire reference", "a travel reimbursement record", "a balance confirmation letter"],
+    "negative_urgent": ["a deposit confirmation", "a refund reference", "a signed account letter", "a returned-payment receipt", "a missing bank notice"],
+    "service": ["order a new checkbook", "rename an account in the app", "change a branch appointment", "find the opening hours of a branch", "see my deposit limit"],
+    "courtesy": ["a savings account", "a check order", "a new branch", "a debit card", "the banking app"],
+    "verification": ["a callback", "a check order", "a branch visit", "a deposit query", "a secure message"],
+    "requested_data": ["a paper check order", "a deposit receipt", "a monthly fee", "a returned bank letter", "a delivery notice"],
+    "consent": ["open a callback request", "send instructions to the secure inbox", "start a review of the fee", "create a support ticket", "arrange a branch appointment"],
+    "other": ["the pending tab", "the secure inbox", "the settings screen", "the delivery tracker", "the account overview"]
+  },
+  "label_phrases": {
+    "negative": ["I'm disappointed that I keep getting conflicting answers about {topic}.", "The way the bank has handled {topic} has been really frustrating.", "I shouldn't have to explain {topic} from scratch every time.", "I've followed up repeatedly on {topic}; each person has passed me to someone else.", "I'm unhappy with how support has dealt with {topic}."],
+    "urgent": ["Can you find {topic} before {deadline}? The reviewer closes my case then.", "Please get me {topic} as soon as possible. My filing window closes at {deadline}.", "Could you prioritize {topic}? I have to submit it by {deadline}.", "I need {topic} today, before {deadline}, or I miss the reimbursement deadline.", "Can you check on {topic} now? I need it before the intake closes at {deadline}."],
+    "negative_urgent": ["I’m unhappy that support keeps sending the wrong file. Can someone get me {topic} before my {deadline} cutoff?", "This is the third time I've been sent to the wrong desk. I need {topic} before {deadline}.", "The way this has been handled is frustrating. Please sort out {topic} before {deadline}.", "Support promised the file and then closed my case. Can you get me {topic} now, before {deadline}?", "I'm disappointed I've had to chase this. Please prioritize {topic}; the receiving office closes at {deadline}."],
+    "service": ["How do I {topic}?", "Can you tell me how to {topic}?", "Could you help me {topic}?", "Where should I go to {topic}?", "I'd like to know what I need to do to {topic}."],
+    "courtesy": ["Thank you for your help.", "Thanks, I appreciate it.", "Have a good day.", "Thanks again.", "Take care."],
+    "verification": ["My demo profile alias is {profile}.", "The test profile is {profile}.", "For the profile check, use {profile}.", "It's the demo profile named {profile}.", "The alias on my test profile is {profile}."],
+    "requested_data": ["It has reference {reference}.", "The reference shown is {reference}.", "I found the reference: {reference}.", "It's listed under {reference}.", "The number printed on it is {reference}."],
+    "consent_yes": ["Yes.", "Yes, please do that.", "That works for me. Go ahead.", "I agree, please proceed.", "Please go ahead with that."],
+    "consent_no": ["No.", "I'd rather you didn't.", "No thanks, I don't want to go ahead.", "Please don't do that yet.", "Let's skip it for now."],
+    "other_yes": ["Yes.", "I have, yes.", "Yes, I checked it.", "I did.", "Yep, I already looked."],
+    "other_no": ["No.", "Not yet.", "No, I haven't checked.", "I haven't.", "No, I didn't open it."]
+  }
+}

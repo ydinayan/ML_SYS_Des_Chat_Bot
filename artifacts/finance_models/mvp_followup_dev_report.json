@@ -1,0 +1,177 @@
+{
+  "scope": "dev",
+  "profiles": {
+    "reference": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "embedding_model": "text-embedding-3-small",
+      "settings": {
+        "variant": "reference",
+        "rag_option": {
+          "mode": "selector"
+        },
+        "fast_bank": true,
+        "contextual_rag": false,
+        "urgency_guide": false
+      },
+      "prompt_sha256": "d67617b5706ef1f8d074c7a9af0e71c8660d412754fef66371db4e1b2b744b54",
+      "provenance": {
+        "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+        "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+        "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+        "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+        "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+        "graph_policy": "63baa48aa1ee4e39b73db273545b3e57872f39116fe764f2a72ad7bd0d401b59"
+      },
+      "sha256": "13a2f81746ab12e94577d52c141d7deb9ef126f012076328b46d49e2ae8ba74c"
+    },
+    "context": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "embedding_model": "text-embedding-3-small",
+      "settings": {
+        "variant": "reference",
+        "rag_option": {
+          "mode": "selector"
+        },
+        "fast_bank": true,
+        "contextual_rag": true,
+        "urgency_guide": false
+      },
+      "prompt_sha256": "d67617b5706ef1f8d074c7a9af0e71c8660d412754fef66371db4e1b2b744b54",
+      "provenance": {
+        "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+        "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+        "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+        "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+        "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+        "graph_policy": "63baa48aa1ee4e39b73db273545b3e57872f39116fe764f2a72ad7bd0d401b59"
+      },
+      "sha256": "df94fcbfa7623d88494c0ba52cb02e2f04521d2fe884feb8b314017e13f18cd3"
+    },
+    "urgency": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "embedding_model": "text-embedding-3-small",
+      "settings": {
+        "variant": "reference",
+        "rag_option": {
+          "mode": "selector"
+        },
+        "fast_bank": true,
+        "contextual_rag": false,
+        "urgency_guide": true
+      },
+      "prompt_sha256": "adec26f322244c7ea65f8cf782a8ef8c4e9259288d0fe845f92bd318ac23a208",
+      "provenance": {
+        "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+        "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+        "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+        "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+        "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+        "graph_policy": "63baa48aa1ee4e39b73db273545b3e57872f39116fe764f2a72ad7bd0d401b59"
+      },
+      "sha256": "9aae0af4495164495abba5c8df677049be0e4c51fcf70813eab51dfa80034587"
+    }
+  },
+  "metrics": {
+    "context": {
+      "reference": {
+        "goals": 24,
+        "correct": 12,
+        "grounded": 12,
+        "recall_at_3": 0.75,
+        "unsupported": 0,
+        "runtime_errors": 0,
+        "correct_by_case_type": {
+          "clarify": 6,
+          "historical": 0,
+          "previous": 0,
+          "switch": 6
+        }
+      },
+      "context": {
+        "goals": 24,
+        "correct": 24,
+        "grounded": 24,
+        "recall_at_3": 1.0,
+        "unsupported": 0,
+        "runtime_errors": 0,
+        "correct_by_case_type": {
+          "clarify": 6,
+          "historical": 6,
+          "previous": 6,
+          "switch": 6
+        }
+      }
+    },
+    "urgency": {
+      "reference": {
+        "goals": 24,
+        "correct": 13,
+        "false_priority": 11,
+        "missed_urgent": 0,
+        "runtime_errors": 0,
+        "critical": 0
+      },
+      "urgency": {
+        "goals": 24,
+        "correct": 21,
+        "false_priority": 3,
+        "missed_urgent": 0,
+        "runtime_errors": 0,
+        "critical": 0
+      }
+    }
+  },
+  "chosen": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "embedding_model": "text-embedding-3-small",
+    "settings": {
+      "variant": "reference",
+      "rag_option": {
+        "mode": "selector"
+      },
+      "fast_bank": true,
+      "contextual_rag": true,
+      "urgency_guide": true
+    },
+    "prompt_sha256": "adec26f322244c7ea65f8cf782a8ef8c4e9259288d0fe845f92bd318ac23a208",
+    "provenance": {
+      "prompt": "d3fd1913bafeb07bb55b59457229ddf37ce8b839868c6a986c4661b7acae5269",
+      "evidence": "c69d15029b1d862eabd9260827b275b02a72e1d5b188970cb332af1c61ad1bb3",
+      "bank": "28ed645af0d0549b61cfeb37e54088af0319d1266651a6a4a18aedfc58a1c7ce",
+      "dev_data": "e6350fd78420f70d263e4ae4476c2f60e57758e8824be14a628cbc95c2d1dba3",
+      "context_policy": "4249fbdffe0f43d2581a7767abd7d6d8d9c8e8de8a4a57268ef129a0994904f4",
+      "graph_policy": "63baa48aa1ee4e39b73db273545b3e57872f39116fe764f2a72ad7bd0d401b59"
+    },
+    "sha256": "339286234895c25847470db6ad6535d2638ccd5e3fbe9b57bedf95a3ba896267"
+  },
+  "preliminary_context_without_source_versions": {
+    "reference": {
+      "goals": 24,
+      "correct": 13,
+      "grounded": 13,
+      "recall_at_3": 0.75,
+      "unsupported": 0,
+      "runtime_errors": 0,
+      "correct_by_case_type": {
+        "clarify": 6,
+        "historical": 0,
+        "previous": 1,
+        "switch": 6
+      }
+    },
+    "context": {
+      "goals": 24,
+      "correct": 19,
+      "grounded": 19,
+      "recall_at_3": 1.0,
+      "unsupported": 0,
+      "runtime_errors": 0,
+      "correct_by_case_type": {
+        "clarify": 6,
+        "historical": 1,
+        "previous": 6,
+        "switch": 6
+      }
+    }
+  }
+}

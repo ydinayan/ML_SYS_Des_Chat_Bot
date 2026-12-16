@@ -1,0 +1,40 @@
+{
+  "n": 7749,
+  "test_ids_sha256": "0cd066a475771aabee92122beb84456a06a0869a870fbe1441acc99f6a0d23bd",
+  "version": {
+    "code_sha256": "bb7f8daeb59c2fe56872bee78e63010fd1788989994c1da23d6e9922cabc86e2",
+    "model_or_profile_sha256": "1f3e8acb969e74fe76bd347beb47ca14a85016e54cabc3305e27a7a41f307bf0",
+    "kb_sha256": "f5842fa5f1eddc5a049b2a7dcb890c7fc1269effa64fd61e7f4fb95fec955fee"
+  },
+  "context": 2,
+  "matches": {
+    "feature_text": 7749,
+    "class_and_flags": 7749
+  },
+  "changed_labels": 1845,
+  "offline": {
+    "macro_f1": 0.735426536439227,
+    "negative_recall": 0.2830188679245283,
+    "urgent_recall": 0.3783783783783784
+  },
+  "last_only": {
+    "macro_f1": 0.6724441359193711,
+    "negative_recall": 0.5471698113207547,
+    "urgent_recall": 0.7297297297297297
+  },
+  "routes": {
+    "counts": {
+      "silence": 1559,
+      "handoff": 1577,
+      "verify_demo_profile": 1739,
+      "acknowledge": 996,
+      "record_details": 1105,
+      "record_decline": 464,
+      "record_consent": 198,
+      "clarify": 66,
+      "handoff_priority": 45
+    },
+    "negative_handoff_recall": 0.5660377358490566,
+    "urgent_priority_recall": 0.5135135135135135
+  }
+}

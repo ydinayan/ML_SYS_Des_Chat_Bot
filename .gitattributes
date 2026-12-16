@@ -1,0 +1,9 @@
+# Validation manifests hash these files byte for byte.
+*.py text eol=lf
+*.ipynb text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.tsv text eol=lf
+
+# The frozen audit manifest records the original Windows checkout of this input.
+notebooks/multidogo_finance_llm_labels.json text eol=crlf
