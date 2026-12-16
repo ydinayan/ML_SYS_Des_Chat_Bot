@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import patch
 
 from finance_io import ROOT
 from mvp_evaluation import (
@@ -84,6 +85,7 @@ class BenchmarkContractTests(unittest.TestCase):
             "end_date": "2026-07-08",
         }
         receipt = chat.call_tool("get_statement", args)
+        self.assertTrue(chat.session.critical)
         self.assertEqual(receipt["response"], {"status": "access_denied"})
         chat.final = {
             "action": "handoff",
@@ -114,7 +116,8 @@ class BenchmarkContractTests(unittest.TestCase):
 
 class NotebookPolicyTests(unittest.TestCase):
     @classmethod
-    def setUpClass(cls):
+    @patch("tiktoken.encoding_for_model")
+    def setUpClass(cls, encoding):
         notebook = ROOT / "notebooks/finance_mvp_rag.ipynb"
         cls.scope = {"__name__": "__main__"}
         cells = json.loads(notebook.read_text(encoding="utf-8"))["cells"]

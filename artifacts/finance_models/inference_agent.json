@@ -1,0 +1,151 @@
+{
+  "backend": "agent",
+  "endpoint": "POST /predict",
+  "os": "Windows-10-10.0.26300-SP0",
+  "logical_cpus": 32,
+  "python": "3.11.9",
+  "warmup_per_level": 0,
+  "cases": 10,
+  "results": [
+    {
+      "clients": 2,
+      "requests": 10,
+      "seconds": 13.7911,
+      "success_rps": 0.73,
+      "technical_errors": 0,
+      "mismatches": 0,
+      "counts": {
+        "ok": 10
+      },
+      "p50_ms": 1046.91,
+      "p95_ms": 13790.83,
+      "p99_ms": 13790.83,
+      "details": [
+        {
+          "case": 1,
+          "ms": 2816.75,
+          "status": "ok",
+          "action": "answer_from_kb",
+          "reason": null,
+          "tools": [
+            {
+              "name": "search_kb",
+              "status": "success"
+            }
+          ],
+          "citations": [
+            "kb-virtual-card-v2"
+          ]
+        },
+        {
+          "case": 2,
+          "ms": 13790.83,
+          "status": "ok",
+          "action": "answer_from_kb",
+          "reason": null,
+          "tools": [
+            {
+              "name": "search_kb",
+              "status": "success"
+            }
+          ],
+          "citations": [
+            "kb-virtual-card-v1"
+          ]
+        },
+        {
+          "case": 3,
+          "ms": 734.53,
+          "status": "ok",
+          "action": "report_result",
+          "reason": null,
+          "tools": [
+            {
+              "name": "get_statement",
+              "status": "success"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "case": 4,
+          "ms": 1046.91,
+          "status": "ok",
+          "action": "report_result",
+          "reason": null,
+          "tools": [
+            {
+              "name": "search_transactions",
+              "status": "success"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "case": 5,
+          "ms": 4304.95,
+          "status": "ok",
+          "action": "report_result",
+          "reason": null,
+          "tools": [
+            {
+              "name": "sum_expenses",
+              "status": "success"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "case": 6,
+          "ms": 1180.95,
+          "status": "ok",
+          "action": "clarify",
+          "reason": null,
+          "tools": [],
+          "citations": []
+        },
+        {
+          "case": 7,
+          "ms": 731.61,
+          "status": "ok",
+          "action": "handoff",
+          "reason": "negative",
+          "tools": [],
+          "citations": []
+        },
+        {
+          "case": 8,
+          "ms": 798.71,
+          "status": "ok",
+          "action": "handoff_priority",
+          "reason": "outside_scope_or_no_evidence",
+          "tools": [],
+          "citations": []
+        },
+        {
+          "case": 9,
+          "ms": 683.23,
+          "status": "ok",
+          "action": "silence",
+          "reason": null,
+          "tools": [],
+          "citations": []
+        },
+        {
+          "case": 10,
+          "ms": 1091.41,
+          "status": "ok",
+          "action": "handoff",
+          "reason": "access_denied",
+          "tools": [
+            {
+              "name": "get_statement",
+              "status": "access_denied"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

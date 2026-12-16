@@ -1,6 +1,8 @@
+import argparse
 import hashlib
 import json
 from collections import defaultdict
+from pathlib import Path
 from time import perf_counter
 
 import joblib
@@ -124,7 +126,7 @@ def predict_labels(model, histories):
     return labels, flags
 
 
-def train():
+def train(model_path=OUTPUT / "baseline.joblib"):
     started = perf_counter()
     raw = read_turns(ROOT / "data/multidogo_finance/unannotated/finance.tsv")
     eda = json.loads(
@@ -179,7 +181,8 @@ def train():
     output = run_directory("train")
     draft = output / "baseline.joblib"
     joblib.dump(best_model, draft, compress=3)
-    draft.replace(OUTPUT / "baseline.joblib")
+    model_path.parent.mkdir(parents=True, exist_ok=True)
+    draft.replace(model_path)
     report = {
         "split_seed": SEED,
         "labels": eda["categories"],
@@ -202,4 +205,11 @@ def train():
 
 
 if __name__ == "__main__":
-    train()
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--model-path",
+        type=Path,
+        default=OUTPUT / "baseline.joblib",
+        help="Destination for the trained model",
+    )
+    train(parser.parse_args().model_path)

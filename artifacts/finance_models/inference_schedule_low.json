@@ -1,0 +1,164 @@
+{
+  "backend": "agent_stub",
+  "profile": "8268a04cfe06a9a6144ca6bf873c199555d6087b12267bf1f0461fc14fa6d155",
+  "seed": 917,
+  "seconds_per_level": 300,
+  "delays_s": {
+    "planner": 0.65,
+    "retrieval": 0.25,
+    "evidence": 0.6
+  },
+  "limit": 6,
+  "error_rate_during_load": 0,
+  "levels": [
+    {
+      "scheduled_rps": 0.5,
+      "planned": 150,
+      "elapsed_s": 300.006,
+      "counts": {
+        "ok": 150
+      },
+      "success_rps_with_drain": 0.5,
+      "dispatch_lag": {
+        "p50_ms": 8.26,
+        "p95_ms": 18.39
+      },
+      "elapsed_from_due": {
+        "p50_ms": 664.27,
+        "p95_ms": 1520.84
+      },
+      "stages": {
+        "planner": {
+          "p50_ms": 650.54,
+          "p95_ms": 650.84
+        },
+        "retrieval": {
+          "p50_ms": 250.57,
+          "p95_ms": 250.78
+        },
+        "evidence": {
+          "p50_ms": 600.58,
+          "p95_ms": 600.91
+        },
+        "bank_read": {
+          "p50_ms": 0.02,
+          "p95_ms": 0.03
+        }
+      }
+    },
+    {
+      "scheduled_rps": 1.0,
+      "planned": 300,
+      "elapsed_s": 300.002,
+      "counts": {
+        "ok": 300
+      },
+      "success_rps_with_drain": 1.0,
+      "dispatch_lag": {
+        "p50_ms": 4.76,
+        "p95_ms": 17.97
+      },
+      "elapsed_from_due": {
+        "p50_ms": 660.84,
+        "p95_ms": 1518.26
+      },
+      "stages": {
+        "planner": {
+          "p50_ms": 650.52,
+          "p95_ms": 650.8
+        },
+        "bank_read": {
+          "p50_ms": 0.02,
+          "p95_ms": 0.02
+        },
+        "retrieval": {
+          "p50_ms": 250.47,
+          "p95_ms": 250.92
+        },
+        "evidence": {
+          "p50_ms": 600.59,
+          "p95_ms": 600.91
+        }
+      }
+    }
+  ],
+  "version": {
+    "code_sha256": "1e39c5466c0f46f71fda0dcb1879a03471534721021c6c1a1114a8789fab64bc",
+    "model_or_profile_sha256": "3ea3c9064a9e774ef170b85dcf877437c8a7e65a11bc727ccf7e8c3eae97d43e",
+    "kb_sha256": "f5842fa5f1eddc5a049b2a7dcb890c7fc1269effa64fd61e7f4fb95fec955fee"
+  },
+  "generator_sha256": "dcd92504ad9f7f2099a4ef672f291dd8ec0a1734fadc80d28bee8b4952f520cc",
+  "faults": [
+    {
+      "fault": "slow",
+      "calls": {
+        "planner": 1
+      },
+      "reason": null,
+      "action": "report_result",
+      "tools": [
+        {
+          "name": "get_statement",
+          "status": "success"
+        }
+      ],
+      "ms": 2009.9
+    },
+    {
+      "fault": "429",
+      "calls": {
+        "planner": 2
+      },
+      "reason": "model_or_api_error",
+      "action": "handoff",
+      "tools": [],
+      "ms": 1555.29
+    },
+    {
+      "fault": "embedding",
+      "calls": {
+        "planner": 1,
+        "embedding": 2
+      },
+      "reason": "model_or_api_error",
+      "action": "handoff",
+      "tools": [
+        {
+          "name": "search_kb",
+          "status": "error"
+        }
+      ],
+      "ms": 1407.7
+    },
+    {
+      "fault": "bank",
+      "calls": {
+        "planner": 1
+      },
+      "reason": "timeout",
+      "action": "handoff",
+      "tools": [
+        {
+          "name": "get_statement",
+          "status": "timeout"
+        }
+      ],
+      "ms": 654.28
+    },
+    {
+      "fault": "recovery",
+      "calls": {
+        "planner": 1
+      },
+      "reason": null,
+      "action": "report_result",
+      "tools": [
+        {
+          "name": "get_statement",
+          "status": "success"
+        }
+      ],
+      "ms": 654.69
+    }
+  ]
+}
